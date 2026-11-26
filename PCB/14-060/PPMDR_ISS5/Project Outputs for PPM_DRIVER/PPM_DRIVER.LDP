@@ -1,0 +1,3 @@
+Layer Pairs Export File for PCB: H:\Engineering\RD\RD81-PPM driver\PCB\PPMDR_ISS5\PPM_DRIVER.PcbDoc
+LayersSetName=Top_Bot_Thru_Holes|DrillFile=ppm_driver-roundholes.txt|LayerPairs=gtl,gbl
+LayersSetName=Top_Bot_Slot_Holes|DrillFile=ppm_driver-slotholes.txt|LayerPairs=gtl,gbl

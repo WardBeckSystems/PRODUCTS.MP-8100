@@ -1,0 +1,89 @@
+Protel Design System Design Rule Check
+PCB File : H:\Engineering\WBSProducts\MPXX\PCB\14-060\PPMDR_ISS5\PPM_DRIVER.PcbDoc
+Date     : 2/1/2016
+Time     : 3:34:00 PM
+
+Processing Rule : Clearance Constraint (Gap=30mil) (InNet('GND')),((InComponent('C4') OR InComponent('Q8')))
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=25mil) (InNet('GND')),((InComponent('C1') OR InComponent('C2') OR InComponent('C3') OR InComponent('C5') OR InComponent('C6') OR InComponent('C7')))
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=20mil) (InNet('GND')),((InPadClass('All Pads')))
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=10mil) (InNet('NetC56_2')),(InNet('NetC56_2'))
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=10mil) (InNet('NetC55_2')),(InNet('NetC55_2'))
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=10mil) (InNet('NetC65_2')),(InNet('NetC65_2'))
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=10mil) (InNet('NetC64_2')),(InNet('NetC64_2'))
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=10mil) (InNet('NetC66_2')),(InNet('NetC66_2'))
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=10mil) (InNet('VCC_P')),(InNet('VCC_P'))
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=10mil) (InNet('NetC60_1')),(InNet('NetC60_1'))
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=10mil) (InNet('NetC61_2')),(InNet('NetC61_2'))
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=10mil) (InNet('GND')),(All)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=4mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=20mil) (Max=30mil) (Preferred=20mil) (InNetClass('Power'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=1mil) (Max=30mil) (Preferred=10mil) (All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=20mil) (Conductor Width=50mil) (Air Gap=10mil) (Entries=2) ((InNet('VCC_P') AND InComponent('P14')))
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Direct Connect )(Expansion=20mil) (Conductor Width=20mil) (Air Gap=10mil) (Entries=4) (IsVia)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=20mil) (Conductor Width=20mil) (Air Gap=10mil) (Entries=2) (All)
+Rule Violations :0
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=1mil) (Max=250mil) (All)
+Rule Violations :0
+
+Processing Rule : Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All)
+Rule Violations :0
+
+Processing Rule : Hole To Hole Clearance (Gap=10mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=3mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Silkscreen Over Component Pads (Clearance=10mil) (Disabled)(All),(All)
+Rule Violations :0
+
+Processing Rule : Silk to Silk (Clearance=0mil) (Disabled)(All),(All)
+Rule Violations :0
+
+Processing Rule : Net Antennae (Tolerance=0mil) (All)
+Rule Violations :0
+
+
+Violations Detected : 0
+Time Elapsed        : 00:00:00

@@ -1,0 +1,20 @@
+---------------------------------------------------------------------------
+NCDrill File Report For: PPM_DRIVER.PcbDoc   2/11/2015  4:58:22 PM
+---------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : PPM_DRIVER-RoundHoles.TXT
+ASCII SlotHoles File : PPM_DRIVER-SlotHoles.TXT
+EIA File   : PPM_DRIVER.DRL
+
+Tool         Hole Size           Hole Type     Hole Count Plated       Tool Travel
+---------------------------------------------------------------------------
+T1        14mil (0.3556mm)         Round          35               299.77 Inch (7614.10 mm)
+T2        21.65mil (0.54991mm)     Round          24               290.91 Inch (7389.04 mm)
+T3        38mil (0.9652mm)         Round          22               296.48 Inch (7530.53 mm)
+T4        230mil (5.842mm)         Slot           2                288.84 Inch (7336.66 mm)
+T5        125mil (3.175mm)         Round          4         NPTH   297.56 Inch (7557.94 mm)
+---------------------------------------------------------------------------
+Totals                                            87               1473.55 Inch (37428.27 mm)
+
+Total Processing Time (hh:mm:ss) : 00:00:02
