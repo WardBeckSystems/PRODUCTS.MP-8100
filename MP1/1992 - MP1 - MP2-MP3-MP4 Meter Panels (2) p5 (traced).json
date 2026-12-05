@@ -1,0 +1,74 @@
+{
+ "drawing": "Products/METERING/MP1/1992 - MP1 - MP2-MP3-MP4 Meter Panels (2).pdf",
+ "page": 5,
+ "version": 1,
+ "trace": "_traces/bc0aa2c4d4d1ae86-p5.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1568, 2000],
+  "mm": [338.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "5", "pages": "42"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, 0.0, 313.5, 425.3],
+ "outlines": {
+  "line": {"rings": 321, "straight": {"n": 3332, "mm": 7232.6}, "curved": {"n": 802, "mm": 1319.2}},
+  "text": {"rings": 232, "straight": {"n": 1741, "mm": 2838.5}, "curved": {"n": 403, "mm": 694.6}}
+ },
+ "circles": [
+  {"c": [229.9, 98.2], "r": 2.3, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [161.9, 78.8], "r": 2.3, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [143.8, 98.9], "r": 2.3, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [242.3, 68.3], "r": 2.3, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [253.7, 98.0], "r": 2.3, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [241.9, 78.3], "r": 2.3, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [213.1, 98.3], "r": 2.3, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}
+ ],
+ "boxes": [
+  {"mm": [119.4, 209.2, 219.1, 288.7], "w": 99.7, "h": 79.5, "from": "ring"},
+  {"mm": [68.4, 75.6, 107.7, 94.8], "w": 39.3, "h": 19.2, "from": "ring"},
+  {"mm": [108.6, 75.3, 147.9, 94.6], "w": 39.3, "h": 19.2, "from": "ring"},
+  {"mm": [148.5, 75.1, 187.8, 94.3], "w": 39.3, "h": 19.3, "from": "ring"},
+  {"mm": [188.7, 74.7, 228.0, 94.2], "w": 39.3, "h": 19.5, "from": "ring"},
+  {"mm": [228.6, 74.4, 267.7, 93.7], "w": 39.1, "h": 19.3, "from": "ring"},
+  {"mm": [68.4, 49.9, 107.7, 74.9], "w": 39.3, "h": 25.0, "from": "ring"},
+  {"mm": [108.4, 49.4, 147.9, 74.9], "w": 39.5, "h": 25.5, "from": "ring"},
+  {"mm": [148.5, 49.2, 187.8, 74.5], "w": 39.3, "h": 25.3, "from": "ring"},
+  {"mm": [188.3, 48.8, 227.9, 74.1], "w": 39.6, "h": 25.3, "from": "ring"},
+  {"mm": [228.4, 48.8, 267.7, 73.8], "w": 39.3, "h": 25.0, "from": "ring"}
+ ],
+ "text": {
+  "words": 24,
+  "lines": [
+   {"mm": [41.0, 399.6, 152.4, 406.8], "text": "ARD- BECK SYS EMS LTD."},
+   {"mm": [136.2, 377.6, 142.7, 382.4], "text": "RS"},
+   {"mm": [152.4, 377.6, 197.3, 382.4], "text": "'01 Vl! lApRO"},
+   {"mm": [130.6, 366.2, 159.3, 370.7], "text": "MPl Mn"},
+   {"mm": [178.8, 366.2, 210.3, 370.7], "text": "METE PA"},
+   {"mm": [120.9, 290.0, 218.7, 295.7], "text": "PAD80ARO COMPONENT LAYOUT"},
+   {"mm": [92.0, 110.5, 237.5, 184.2], "text": "r=c:"},
+   {"mm": [135.8, 181.6, 203.4, 187.3], "text": "PA080ARO SCHEMATIC"},
+   {"mm": [82.7, 139.0, 98.7, 144.1], "text": "INPUT"},
+   {"mm": [281.3, 65.6, 302.5, 74.7], "text": "ps"},
+   {"mm": [269.7, 54.0, 291.7, 65.5], "text": "BS"},
+   {"mm": [247.0, 31.3, 265.8, 38.5], "text": "tp"},
+   {"mm": [239.9, 24.2, 261.0, 31.4], "text": "ht"}
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 338 × 432 mm, 1568 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–314 mm across, 0–425 mm up",
+  "- **Outlines:** line 321 rings, 3,332 straight (7,233 mm) / 802 curved (1,319 mm); text 232 rings, 1,741 straight (2,838 mm) / 403 curved (695 mm)",
+  "- **Circles and arcs:** 7 circles, 0 arcs; largest r 2.3 @ (229.9, 98.2), r 2.3 @ (161.9, 78.8), r 2.3 @ (143.8, 98.9), r 2.3 @ (242.3, 68.3)",
+  "- **Closed boxes:** 11",
+  "- **Words (OCR):** 24 in 13 lines: ARD- BECK SYS EMS LTD. · RS · '01 Vl! lApRO · MPl Mn · METE PA · PAD80ARO COMPONENT LAYOUT · r=c: · PA080ARO SCHEMATIC · INPUT · ps · BS · tp"
+ ]
+}

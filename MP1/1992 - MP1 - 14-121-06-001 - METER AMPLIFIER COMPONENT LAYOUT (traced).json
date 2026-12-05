@@ -1,0 +1,118 @@
+{
+ "drawing": "Products/METERING/MP1/1992 - MP1 - 14-121-06-001 - METER AMPLIFIER COMPONENT LAYOUT.jpg",
+ "version": 1,
+ "trace": "_traces/95ef4e2519337abd.svg",
+ "sheet": {
+  "number": "14-121-06-001",
+  "title": "Meter Amplifier Component Layout",
+  "dtype": "06",
+  "type": "component layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1568, 2000],
+  "mm": [338.5, 431.8],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [4.3, 19.2, 314.2, 372.4],
+ "outlines": {
+  "line": {"rings": 363, "straight": {"n": 2856, "mm": 3788.3}, "curved": {"n": 827, "mm": 934.7}},
+  "text": {"rings": 290, "straight": {"n": 2278, "mm": 2243.6}, "curved": {"n": 642, "mm": 741.2}},
+  "tb": {"rings": 40, "straight": {"n": 398, "mm": 561.8}, "curved": {"n": 102, "mm": 122.6}}
+ },
+ "circles": [
+  {"c": [58.7, 224.3], "r": 10.0, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.6},
+  {"c": [114.5, 224.4], "r": 10.0, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.6},
+  {"c": [114.5, 224.4], "r": 4.0, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.6},
+  {"c": [58.6, 224.3], "r": 4.0, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.6},
+  {"c": [82.6, 271.2], "r": 3.2, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.9},
+  {"c": [15.2, 260.2], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [29.8, 260.2], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [15.2, 275.2], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [29.8, 270.2], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [29.8, 265.3], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [20.0, 260.2], "r": 1.3, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}
+ ],
+ "boxes": [
+  {
+   "mm": [7.8, 178.7, 166.3, 282.0],
+   "w": 158.5,
+   "h": 103.3,
+   "from": "ring",
+   "words": [
+    "SVI",
+    "WBS",
+    "RIZ",
+    "Sak",
+    "SENS",
+    "CANADA",
+    "STRAP",
+    "14-121",
+    "8a",
+    "148",
+    "ISSUE",
+    "24",
+    "hlo",
+    "22/25",
+    "22233",
+    "22/25",
+    "44 &",
+    "333z",
+    "22422",
+    "29",
+    "22"
+   ]
+  },
+  {"mm": [81.4, 256.5, 84.0, 260.4], "w": 2.6, "h": 3.9, "from": "ring"},
+  {"mm": [23.5, 250.0, 26.1, 255.8], "w": 2.6, "h": 5.8, "from": "ring"},
+  {"mm": [77.1, 198.8, 80.3, 202.9], "w": 3.2, "h": 4.1, "from": "ring"},
+  {"mm": [81.2, 198.8, 84.2, 202.7], "w": 3.0, "h": 3.9, "from": "ring"}
+ ],
+ "text": {
+  "words": 31,
+  "lines": [
+   {"mm": [18.1, 277.2, 25.0, 281.1], "text": "SVI"},
+   {"mm": [93.3, 265.1, 101.3, 275.7], "text": "RIZ Sak"},
+   {"mm": [134.3, 271.0, 148.8, 277.9], "text": "WBS"},
+   {"mm": [18.1, 267.9, 27.2, 272.2], "text": "SENS"},
+   {"mm": [130.6, 265.1, 151.6, 271.6], "text": "CANADA"},
+   {"mm": [17.5, 264.3, 28.3, 268.1], "text": "STRAP"},
+   {"mm": [126.7, 258.0, 155.9, 265.7], "text": "14-121"},
+   {"mm": [56.1, 254.3, 66.9, 263.0], "text": "8a"},
+   {"mm": [84.2, 254.8, 94.6, 262.9], "text": "148"},
+   {"mm": [130.4, 253.5, 147.7, 258.7], "text": "ISSUE"},
+   {"mm": [86.8, 248.3, 94.8, 256.0], "text": "24"},
+   {"mm": [12.1, 247.4, 19.0, 250.8], "text": "hlo"},
+   {"mm": [129.8, 229.1, 141.0, 232.9], "text": "22/25"},
+   {"mm": [13.0, 215.9, 33.0, 224.5], "text": "22233"},
+   {"mm": [129.8, 215.0, 141.0, 219.4], "text": "22/25"},
+   {"mm": [11.0, 197.3, 25.5, 207.6], "text": "44 &"},
+   {"mm": [13.2, 194.1, 21.2, 199.4], "text": "22"},
+   {"mm": [28.5, 192.2, 54.8, 200.3], "text": "333z 29"},
+   {"mm": [122.4, 192.6, 142.9, 200.3], "text": "22422"},
+   {"mm": [205.5, 55.7, 315.0, 62.7], "text": "WBS WARD-BECK SYSTEMS"},
+   {"mm": [244.8, 44.9, 270.1, 51.4], "text": "SA14-121"},
+   {"mm": [227.3, 37.6, 235.3, 43.1], "text": "VU"},
+   {"mm": [237.3, 36.7, 288.0, 43.2], "text": "METER AMPLIFIER"},
+   {"mm": [227.1, 28.5, 287.6, 35.5], "text": "COMPONENT LA YOUT"},
+   {"mm": [207.3, 18.4, 245.5, 24.8], "text": "14-121-06-001"},
+   {"mm": [295.6, 19.0, 308.1, 25.5], "text": "IS8."}
+  ]
+ },
+ "title_block": {
+  "mm": [123.5, 47.0, 321.8, 286.6],
+  "from": "title-block words (training set)",
+  "text": ["WBS", "CANADA", "14-121", "ISSUE", "22/25", "22/25", "22422", "WBS WARD-BECK SYSTEMS", "SA14-121"]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** component layout 14-121-06-001, size B (assumed) 338 × 432 mm, 1568 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 4–314 mm across, 19–372 mm up",
+  "- **Outlines:** line 363 rings, 2,856 straight (3,788 mm) / 827 curved (935 mm); text 290 rings, 2,278 straight (2,244 mm) / 642 curved (741 mm); tb 40 rings, 398 straight (562 mm) / 102 curved (123 mm)",
+  "- **Circles and arcs:** 11 circles, 0 arcs; largest r 10.0 @ (58.7, 224.3), r 10.0 @ (114.5, 224.4), r 4.0 @ (114.5, 224.4), r 4.0 @ (58.6, 224.3)",
+  "- **Closed boxes:** 5; named: SVI WBS RIZ Sak SENS CANADA STRAP 14-121",
+  "- **Words (OCR):** 31 in 26 lines: SVI · RIZ Sak · WBS · SENS · CANADA · STRAP · 14-121 · 8a · 148 · ISSUE · 24 · hlo",
+  "- **Title block:** (124, 47)–(322, 287) mm: WBS · CANADA · 14-121 · ISSUE · 22/25 · 22/25 · 22422 · WBS WARD-BECK SYSTEMS · SA14-121"
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "drawing": "Products/METERING/MP1/1992 - MP1 - MP2-MP3-MP4 Meter Panels (2).pdf",
+ "page": 18,
+ "version": 1,
+ "trace": "_traces/bc0aa2c4d4d1ae86-p18.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1568, 2000],
+  "mm": [338.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "18", "pages": "42"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [1.1, 0.0, 333.3, 424.9],
+ "outlines": {
+  "line": {"rings": 159, "straight": {"n": 2411, "mm": 7835.1}, "curved": {"n": 448, "mm": 708.7}},
+  "text": {"rings": 216, "straight": {"n": 1322, "mm": 1613.5}, "curved": {"n": 346, "mm": 526.6}}
+ },
+ "circles": [
+  {"c": [168.1, 248.3], "r": 5.5, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [168.0, 82.7], "r": 5.5, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [87.9, 266.8], "r": 3.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [87.8, 101.3], "r": 3.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [248.2, 266.6], "r": 3.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [248.1, 101.0], "r": 3.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}
+ ],
+ "boxes": [
+  {"mm": [77.5, 231.9, 258.7, 348.7], "w": 181.2, "h": 116.9, "from": "ring", "words": ["II", "dB", "G!!iJ"]},
+  {"mm": [84.4, 278.5, 252.0, 341.8], "w": 167.6, "h": 63.3, "from": "ring", "words": ["II", "dB", "G!!iJ"]},
+  {"mm": [78.4, 232.5, 257.8, 272.1], "w": 179.4, "h": 39.6, "from": "ring"},
+  {"mm": [77.2, 66.3, 258.4, 183.1], "w": 181.2, "h": 116.9, "from": "ring", "words": ["TEST", "11/", "dB", "G!!iJ"]},
+  {"mm": [84.1, 112.9, 251.7, 176.4], "w": 167.6, "h": 63.5, "from": "ring", "words": ["TEST", "11/", "dB", "G!!iJ"]},
+  {"mm": [77.9, 67.0, 257.6, 106.6], "w": 179.6, "h": 39.6, "from": "ring"}
+ ],
+ "text": {
+  "words": 41,
+  "lines": [
+   {"mm": [38.2, 403.7, 147.7, 410.7], "text": "AR D-B ECK SYS EMS lTD"},
+   {"mm": [142.9, 381.3, 194.7, 386.6], "text": "SCA lE OPTIO NS"},
+   {"mm": [113.6, 369.4, 129.5, 374.2], "text": "Mi3M"},
+   {"mm": [139.7, 369.4, 145.1, 374.2], "text": "14"},
+   {"mm": [149.0, 369.4, 200.8, 374.7], "text": "PE AK PRO GR AM"},
+   {"mm": [217.0, 369.2, 224.5, 374.5], "text": "ER"},
+   {"mm": [168.6, 311.1, 177.9, 322.4], "text": "II"},
+   {"mm": [164.5, 298.6, 173.2, 305.3], "text": "dB"},
+   {"mm": [156.1, 283.7, 179.8, 292.6], "text": "G!!iJ"},
+   {"mm": [158.5, 209.2, 179.6, 214.5], "text": "Fi 1·6"},
+   {"mm": [143.6, 203.4, 184.6, 208.9], "text": "MET ER SCAL"},
+   {"mm": [152.2, 196.7, 180.5, 202.4], "text": "Reference"},
+   {"mm": [160.0, 164.3, 179.0, 171.3], "text": "TEST"},
+   {"mm": [182.2, 144.9, 202.3, 155.7], "text": "11/"},
+   {"mm": [164.5, 133.4, 173.2, 139.9], "text": "dB"},
+   {"mm": [156.1, 118.3, 179.8, 127.2], "text": "G!!iJ"},
+   {"mm": [281.3, 65.6, 302.5, 74.7], "text": "ps"},
+   {"mm": [269.7, 54.0, 291.7, 65.5], "text": "BS"},
+   {"mm": [158.5, 55.1, 163.2, 60.3], "text": "Fi"},
+   {"mm": [143.4, 48.4, 182.9, 53.6], "text": "METE SCAL"},
+   {"mm": [144.7, 42.3, 172.7, 48.1], "text": "Referen ce"},
+   {"mm": [185.5, 42.3, 191.9, 48.1], "text": "eu"},
+   {"mm": [247.0, 31.3, 265.8, 38.5], "text": "tp"},
+   {"mm": [239.9, 24.2, 261.0, 31.4], "text": "ht"}
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 338 × 432 mm, 1568 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 1–333 mm across, 0–425 mm up",
+  "- **Outlines:** line 159 rings, 2,411 straight (7,835 mm) / 448 curved (709 mm); text 216 rings, 1,322 straight (1,614 mm) / 346 curved (527 mm)",
+  "- **Circles and arcs:** 6 circles, 0 arcs; largest r 5.5 @ (168.1, 248.3), r 5.5 @ (168.0, 82.7), r 3.7 @ (87.9, 266.8), r 3.7 @ (87.8, 101.3)",
+  "- **Closed boxes:** 6; named: II dB G!!iJ; II dB G!!iJ; TEST 11/ dB G!!iJ; TEST 11/ dB G!!iJ",
+  "- **Words (OCR):** 41 in 24 lines: AR D-B ECK SYS EMS lTD · SCA lE OPTIO NS · Mi3M · 14 · PE AK PRO GR AM · ER · II · dB · G!!iJ · Fi 1·6 · MET ER SCAL · Reference"
+ ]
+}

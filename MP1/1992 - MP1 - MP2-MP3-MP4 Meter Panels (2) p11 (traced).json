@@ -1,0 +1,50 @@
+{
+ "drawing": "Products/METERING/MP1/1992 - MP1 - MP2-MP3-MP4 Meter Panels (2).pdf",
+ "page": 11,
+ "version": 1,
+ "trace": "_traces/bc0aa2c4d4d1ae86-p11.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1568, 2000],
+  "mm": [338.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "11", "pages": "42"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, 0.0, 313.7, 426.2],
+ "outlines": {
+  "line": {"rings": 94, "straight": {"n": 919, "mm": 2070.3}, "curved": {"n": 222, "mm": 397.8}},
+  "text": {"rings": 6, "straight": {"n": 31, "mm": 67.7}, "curved": {"n": 10, "mm": 17.8}}
+ },
+ "circles": [{"c": [172.5, 235.7], "r": 2.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}],
+ "boxes": [
+  {"mm": [167.5, 233.6, 169.9, 237.9], "w": 2.4, "h": 4.3, "from": "ring"},
+  {"mm": [185.0, 233.2, 187.2, 237.9], "w": 2.2, "h": 4.7, "from": "ring"},
+  {"mm": [185.5, 221.2, 187.8, 225.8], "w": 2.4, "h": 4.6, "from": "ring"}
+ ],
+ "text": {
+  "words": 9,
+  "lines": [
+   {"mm": [38.6, 398.3, 146.4, 405.5], "text": "ARD BECK SYS EMS TO"},
+   {"mm": [281.3, 65.6, 302.5, 74.7], "text": "ps"},
+   {"mm": [269.7, 54.0, 291.7, 65.5], "text": "BS"},
+   {"mm": [247.0, 31.3, 265.8, 38.5], "text": "tp"},
+   {"mm": [239.9, 24.2, 261.0, 31.4], "text": "ht"}
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 338 × 432 mm, 1568 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–314 mm across, 0–426 mm up",
+  "- **Outlines:** line 94 rings, 919 straight (2,070 mm) / 222 curved (398 mm); text 6 rings, 31 straight (67.7 mm) / 10 curved (17.8 mm)",
+  "- **Circles and arcs:** 1 circles, 0 arcs; largest r 2.4 @ (172.5, 235.7)",
+  "- **Closed boxes:** 3",
+  "- **Words (OCR):** 9 in 5 lines: ARD BECK SYS EMS TO · ps · BS · tp · ht"
+ ]
+}

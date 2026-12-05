@@ -1,0 +1,44 @@
+{
+ "drawing": "Products/METERING/MP1/1992 - MP1 - MP2-MP3-MP4 Meter Panels.pdf",
+ "page": 30,
+ "version": 1,
+ "trace": "_traces/74df0990e11691f7-p30.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1568, 2000],
+  "mm": [338.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "30", "pages": "42"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.2, 0.0, 306.6, 423.8],
+ "outlines": {
+  "line": {"rings": 28, "straight": {"n": 230, "mm": 1060.4}, "curved": {"n": 16, "mm": 33.7}},
+  "text": {"rings": 87, "straight": {"n": 807, "mm": 1003.5}, "curved": {"n": 232, "mm": 376.1}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 5,
+  "lines": [
+   {"mm": [30.7, 401.1, 150.5, 410.0], "text": "WARD-BECK SYSTEMS LTD_"},
+   {"mm": [132.1, 233.6, 206.6, 241.3], "text": "M435/M436 VU METERS"},
+   {"mm": [237.3, 71.2, 262.1, 77.7], "text": "Lssue_#"},
+   {"mm": [236.8, 64.8, 272.9, 72.0], "text": "July 3, 199 ["},
+   {"mm": [35.8, 18.1, 97.4, 23.9], "text": "Mw9O002 /MPITOMPA WP"}
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 338 × 432 mm, 1568 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–307 mm across, 0–424 mm up",
+  "- **Outlines:** line 28 rings, 230 straight (1,060 mm) / 16 curved (33.7 mm); text 87 rings, 807 straight (1,004 mm) / 232 curved (376 mm)",
+  "- **Words (OCR):** 5 in 5 lines: WARD-BECK SYSTEMS LTD_ · M435/M436 VU METERS · Lssue_# · July 3, 199 [ · Mw9O002 /MPITOMPA WP"
+ ]
+}

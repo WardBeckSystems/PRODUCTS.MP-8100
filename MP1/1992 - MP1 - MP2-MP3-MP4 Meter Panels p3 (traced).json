@@ -1,0 +1,43 @@
+{
+ "drawing": "Products/METERING/MP1/1992 - MP1 - MP2-MP3-MP4 Meter Panels.pdf",
+ "page": 3,
+ "version": 1,
+ "trace": "_traces/74df0990e11691f7-p3.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1568, 2000],
+  "mm": [338.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "3", "pages": "42"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.4, 0.0, 307.4, 426.0],
+ "outlines": {
+  "line": {"rings": 23, "straight": {"n": 204, "mm": 869.0}, "curved": {"n": 17, "mm": 26.1}},
+  "text": {"rings": 56, "straight": {"n": 562, "mm": 769.2}, "curved": {"n": 158, "mm": 253.5}}
+ },
+ "circles": [],
+ "boxes": [{"mm": [184.6, 233.3, 186.8, 237.9], "w": 2.2, "h": 4.6, "from": "ring"}],
+ "text": {
+  "words": 3,
+  "lines": [
+   {"mm": [31.3, 399.0, 151.1, 407.6], "text": "WARD-BECK SYSTEMS LTD"},
+   {"mm": [152.2, 232.7, 182.9, 239.2], "text": "SECTION"},
+   {"mm": [130.6, 220.2, 210.5, 227.4], "text": "MAIN FRAME ASSEMBLY"}
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 338 × 432 mm, 1568 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–307 mm across, 0–426 mm up",
+  "- **Outlines:** line 23 rings, 204 straight (869 mm) / 17 curved (26.1 mm); text 56 rings, 562 straight (769 mm) / 158 curved (254 mm)",
+  "- **Closed boxes:** 1",
+  "- **Words (OCR):** 3 in 3 lines: WARD-BECK SYSTEMS LTD · SECTION · MAIN FRAME ASSEMBLY"
+ ]
+}

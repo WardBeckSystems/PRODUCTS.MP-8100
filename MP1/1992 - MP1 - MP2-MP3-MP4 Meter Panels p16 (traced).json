@@ -1,0 +1,101 @@
+{
+ "drawing": "Products/METERING/MP1/1992 - MP1 - MP2-MP3-MP4 Meter Panels.pdf",
+ "page": 16,
+ "version": 1,
+ "trace": "_traces/74df0990e11691f7-p16.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1568, 2000],
+  "mm": [338.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "16", "pages": "42"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, 0.0, 335.5, 425.3],
+ "outlines": {
+  "line": {"rings": 47, "straight": {"n": 1132, "mm": 6075.1}, "curved": {"n": 138, "mm": 207.5}},
+  "text": {"rings": 216, "straight": {"n": 2014, "mm": 2608.3}, "curved": {"n": 554, "mm": 842.1}},
+  "tb": {"rings": 55, "straight": {"n": 471, "mm": 958.3}, "curved": {"n": 104, "mm": 201.1}}
+ },
+ "circles": [
+  {"c": [249.9, 100.0], "r": 3.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [249.8, 265.6], "r": 3.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}
+ ],
+ "boxes": [
+  {"mm": [79.0, 230.8, 260.4, 347.7], "w": 181.4, "h": 116.9, "from": "ring", "words": ["-12", "-16", "-20", "dB"]},
+  {"mm": [85.9, 277.4, 253.5, 340.7], "w": 167.5, "h": 63.3, "from": "ring", "words": ["-12", "-16", "-20", "dB"]},
+  {"mm": [79.9, 231.5, 259.5, 271.1], "w": 179.6, "h": 39.6, "from": "ring"},
+  {"mm": [78.8, 65.2, 260.5, 182.2], "w": 181.7, "h": 117.0, "from": "ring", "words": ["18,7,", "-12", "-16", "~20", "dB"]},
+  {"mm": [85.7, 112.1, 253.5, 175.3], "w": 167.8, "h": 63.3, "from": "ring", "words": ["18,7,", "-12", "-16", "~20", "dB"]},
+  {"mm": [79.7, 66.3, 259.5, 105.4], "w": 179.8, "h": 39.1, "from": "ring"}
+ ],
+ "text": {
+  "words": 22,
+  "lines": [
+   {"mm": [30.7, 402.7, 150.5, 411.3], "text": "WARD-BECK SYSTEMS LTD"},
+   {"mm": [142.1, 380.0, 196.9, 387.9], "text": "SCALE QPTIONS"},
+   {"mm": [112.7, 368.1, 226.5, 375.8], "text": "M43JM4L PEAKPROCRAMMETER"},
+   {"mm": [144.7, 322.8, 156.1, 330.4], "text": "-12"},
+   {"mm": [131.7, 321.3, 143.1, 328.7], "text": "-16"},
+   {"mm": [115.9, 317.4, 129.5, 325.0], "text": "-20"},
+   {"mm": [165.2, 297.9, 176.0, 306.1], "text": "dB"},
+   {"mm": [158.7, 215.9, 182.2, 222.9], "text": "Fig: 1-2"},
+   {"mm": [144.0, 210.5, 196.9, 217.0], "text": "METER SCALE 2"},
+   {"mm": [110.1, 204.0, 163.4, 211.0], "text": "Reference -8 with"},
+   {"mm": [170.6, 203.4, 231.0, 211.5], "text": "t0 +6 yellow marker"},
+   {"mm": [131.7, 155.9, 143.1, 162.8], "text": "-16"},
+   {"mm": [146.8, 157.6, 155.9, 164.6], "text": "-12"},
+   {"mm": [187.4, 138.8, 227.3, 165.5], "text": "18,7,"},
+   {"mm": [115.9, 151.6, 129.5, 159.7], "text": "~20"},
+   {"mm": [165.6, 133.4, 175.3, 139.9], "text": "dB"},
+   {"mm": [158.0, 52.9, 181.8, 60.6], "text": "Fig: [-3"},
+   {"mm": [144.0, 47.5, 196.3, 54.5], "text": "METER SCALE 3"},
+   {"mm": [151.1, 41.5, 189.3, 47.9], "text": "Reference -8"},
+   {"mm": [57.0, 20.3, 95.9, 25.6], "text": "DA91OO1 /SCALEZ-J"},
+   {"mm": [161.9, 17.3, 172.7, 24.2], "text": "3-2"}
+  ],
+  "scale": "QPTIONS"
+ },
+ "title_block": {
+  "mm": [24.0, 11.6, 203.7, 419.9],
+  "from": "title-block words (training set)",
+  "text": [
+   "WARD-BECK SYSTEMS LTD",
+   "SCALE QPTIONS",
+   "M43JM4L PEAKPROCRAMMETER",
+   "-12",
+   "-16",
+   "-20",
+   "dB",
+   "Fig: 1-2",
+   "METER SCALE 2",
+   "Reference -8 with",
+   "t0 +6 yellow marker",
+   "-16",
+   "-12",
+   "~20",
+   "dB",
+   "Fig: [-3",
+   "METER SCALE 3",
+   "Reference -8",
+   "DA91OO1 /SCALEZ-J",
+   "3-2"
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 338 × 432 mm, 1568 × 2000 px traced (0.216 mm/px); scale QPTIONS",
+  "- **Ink extent:** 0–336 mm across, 0–425 mm up",
+  "- **Outlines:** line 47 rings, 1,132 straight (6,075 mm) / 138 curved (208 mm); text 216 rings, 2,014 straight (2,608 mm) / 554 curved (842 mm); tb 55 rings, 471 straight (958 mm) / 104 curved (201 mm)",
+  "- **Circles and arcs:** 2 circles, 0 arcs; largest r 3.7 @ (249.9, 100.0), r 3.7 @ (249.8, 265.6)",
+  "- **Closed boxes:** 6; named: -12 -16 -20 dB; -12 -16 -20 dB; 18,7, -12 -16 ~20 dB; 18,7, -12 -16 ~20 dB",
+  "- **Words (OCR):** 22 in 21 lines: WARD-BECK SYSTEMS LTD · SCALE QPTIONS · M43JM4L PEAKPROCRAMMETER · -12 · -16 · -20 · dB · Fig: 1-2 · METER SCALE 2 · Reference -8 with · t0 +6 yellow marker · -16",
+  "- **Title block:** (24, 12)–(204, 420) mm: WARD-BECK SYSTEMS LTD · SCALE QPTIONS · M43JM4L PEAKPROCRAMMETER · -12 · -16 · -20 · dB · Fig: 1-2 · METER SCALE 2 · Reference -8 with · t0 +6 yellow marker · -16 · -12 · ~20 · dB · Fig: [-3 · METER S"
+ ]
+}

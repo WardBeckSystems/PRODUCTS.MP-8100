@@ -1,0 +1,73 @@
+{
+ "drawing": "Products/METERING/MP1/1992 - MP1 - MP2-MP3-MP4 Meter Panels.pdf",
+ "page": 32,
+ "version": 1,
+ "trace": "_traces/74df0990e11691f7-p32.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1568, 2000],
+  "mm": [338.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "32", "pages": "42"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.2, 0.0, 309.4, 423.6],
+ "outlines": {
+  "line": {"rings": 31, "straight": {"n": 238, "mm": 986.4}, "curved": {"n": 29, "mm": 50.4}},
+  "text": {"rings": 997, "straight": {"n": 6895, "mm": 7471.8}, "curved": {"n": 2257, "mm": 3492.6}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 65,
+  "lines": [
+   {"mm": [33.7, 400.3, 153.5, 409.9], "text": "WARD-BECK SYSTEMS LTD."},
+   {"mm": [156.5, 378.3, 188.9, 385.2], "text": "GENERAL"},
+   {"mm": [137.5, 366.6, 208.1, 373.6], "text": "M435[M436_VU METER"},
+   {"mm": [41.5, 353.6, 299.2, 362.3], "text": "The M43S/M436 VU Meter and amplifier Integral loop through connections are"},
+   {"mm": [41.0, 347.6, 163.0, 356.2], "text": "assembly   complies with ANSI standard"},
+   {"mm": [178.1, 347.4, 266.0, 355.3], "text": "provided for the meter lamps"},
+   {"mm": [266.2, 346.5, 299.5, 355.4], "text": "along with"},
+   {"mm": [41.0, 342.2, 163.2, 349.9], "text": "#C16.5 with respect t0 meter ballistics and"},
+   {"mm": [178.3, 342.4, 205.8, 347.9], "text": "a current"},
+   {"mm": [206.4, 341.6, 255.8, 349.9], "text": "limiting resistor."},
+   {"mm": [41.0, 336.8, 99.7, 343.5], "text": "scalc characteristics_"},
+   {"mm": [178.1, 329.2, 232.5, 336.9], "text": "The assembly may"},
+   {"mm": [234.0, 329.2, 299.2, 337.4], "text": "be operated from any"},
+   {"mm": [41.5, 323.6, 163.2, 332.0], "text": "The integral  amplifier  drives the meter"},
+   {"mm": [177.3, 322.6, 299.7, 331.4], "text": "regulated or unregulated dc supply voltage"},
+   {"mm": [41.0, 317.4, 163.0, 325.3], "text": "with the correct source impedance and may"},
+   {"mm": [177.5, 317.8, 240.1, 324.3], "text": "from +24 t0 28 volts."},
+   {"mm": [41.0, 312.0, 133.9, 318.9], "text": "bridge across   signal sources as"},
+   {"mm": [136.2, 312.2, 156.5, 318.1], "text": "low a5"},
+   {"mm": [111.4, 305.5, 163.7, 313.7], "text": "VU rcading: The"},
+   {"mm": [41.0, 306.6, 84.4, 313.1], "text": "dBu 50 ohms"},
+   {"mm": [86.4, 306.6, 97.2, 313.1], "text": "for"},
+   {"mm": [41.0, 299.9, 163.4, 307.3], "text": "amplifier isolates the meter from the audio"},
+   {"mm": [41.0, 292.8, 163.7, 301.8], "text": "source being mcasured, thereby elimina ting"},
+   {"mm": [41.0, 287.1, 163.0, 295.8], "text": "any possible loading effect thc intro-"},
+   {"mm": [124.8, 288.0, 131.7, 293.3], "text": "or"},
+   {"mm": [41.0, 281.1, 149.4, 288.9], "text": "duction of distortion products by"},
+   {"mm": [152.6, 281.7, 163.4, 288.2], "text": "the"},
+   {"mm": [41.0, 275.9, 124.1, 282.9], "text": "movement and its rectificrs."},
+   {"mm": [41.0, 263.4, 120.0, 271.6], "text": "The  sensitivity control on"},
+   {"mm": [123.1, 263.4, 163.0, 270.4], "text": "the SAI4-121"},
+   {"mm": [41.5, 256.5, 162.8, 264.6], "text": "Amplifier Assembly covers an input signal"},
+   {"mm": [41.0, 250.9, 163.4, 258.8], "text": "range from dBu 150 ohms to +14 dBu"},
+   {"mm": [41.0, 245.0, 111.2, 252.7], "text": "600 ohms in 4 dB steps:"}
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 338 × 432 mm, 1568 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–309 mm across, 0–424 mm up",
+  "- **Outlines:** line 31 rings, 238 straight (986 mm) / 29 curved (50.4 mm); text 997 rings, 6,895 straight (7,472 mm) / 2,257 curved (3,493 mm)",
+  "- **Words (OCR):** 65 in 34 lines: WARD-BECK SYSTEMS LTD. · GENERAL · M435[M436_VU METER · The M43S/M436 VU Meter and amplifier Integral loop through connections are · assembly   complies with ANSI standard · provided for the meter lamps · along with · #C16.5 with respect t0 meter ballistics and · a current · limiting resistor. · sca"
+ ]
+}

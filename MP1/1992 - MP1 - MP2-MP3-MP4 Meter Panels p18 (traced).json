@@ -1,0 +1,92 @@
+{
+ "drawing": "Products/METERING/MP1/1992 - MP1 - MP2-MP3-MP4 Meter Panels.pdf",
+ "page": 18,
+ "version": 1,
+ "trace": "_traces/74df0990e11691f7-p18.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1568, 2000],
+  "mm": [338.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "18", "pages": "42"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [1.1, 0.0, 333.3, 424.9],
+ "outlines": {
+  "line": {"rings": 53, "straight": {"n": 1041, "mm": 5802.9}, "curved": {"n": 141, "mm": 222.3}},
+  "text": {"rings": 163, "straight": {"n": 1691, "mm": 2135.2}, "curved": {"n": 497, "mm": 763.7}},
+  "tb": {"rings": 66, "straight": {"n": 678, "mm": 1198.5}, "curved": {"n": 135, "mm": 219.2}}
+ },
+ "circles": [
+  {"c": [248.2, 266.6], "r": 3.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [248.1, 101.0], "r": 3.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}
+ ],
+ "boxes": [
+  {"mm": [77.5, 231.9, 258.7, 348.7], "w": 181.2, "h": 116.9, "from": "ring", "words": ["+12", "dB"]},
+  {"mm": [84.4, 278.5, 252.0, 341.8], "w": 167.6, "h": 63.3, "from": "ring", "words": ["+12", "dB"]},
+  {"mm": [78.4, 232.5, 257.8, 272.1], "w": 179.4, "h": 39.6, "from": "ring"},
+  {"mm": [77.2, 66.3, 258.4, 183.1], "w": 181.2, "h": 116.9, "from": "ring", "words": ["TEST", "+12", "dB", "WE"]},
+  {"mm": [84.1, 112.9, 251.7, 176.4], "w": 167.6, "h": 63.5, "from": "ring", "words": ["TEST", "+12", "dB", "WE"]},
+  {"mm": [77.9, 67.0, 257.6, 106.6], "w": 179.6, "h": 39.6, "from": "ring"}
+ ],
+ "text": {
+  "words": 18,
+  "lines": [
+   {"mm": [29.6, 403.7, 149.4, 412.4], "text": "WARD-BECK SYSTEMS LTD"},
+   {"mm": [141.8, 381.1, 195.8, 388.0], "text": "SCALE OPTONS"},
+   {"mm": [112.3, 369.2, 226.0, 376.9], "text": "M43M43A PEAKPRQGRAM METER"},
+   {"mm": [210.9, 318.5, 222.8, 326.1], "text": "+12"},
+   {"mm": [163.2, 297.1, 192.4, 307.4], "text": "dB"},
+   {"mm": [157.0, 209.0, 180.7, 215.9], "text": "Fig: 1-6"},
+   {"mm": [142.5, 203.4, 195.4, 209.9], "text": "METER SCALE 6"},
+   {"mm": [150.3, 196.9, 187.2, 204.1], "text": "Reference 0"},
+   {"mm": [159.1, 164.5, 179.6, 172.7], "text": "TEST"},
+   {"mm": [211.6, 152.9, 223.0, 160.3], "text": "+12"},
+   {"mm": [163.4, 133.4, 174.2, 141.6], "text": "dB"},
+   {"mm": [158.9, 121.8, 170.8, 126.1], "text": "WE"},
+   {"mm": [157.0, 54.0, 179.8, 61.7], "text": "Fig: 1-7"},
+   {"mm": [142.5, 48.6, 194.7, 55.5], "text": "METER SCALE 7"},
+   {"mm": [142.9, 42.1, 194.1, 49.1], "text": "Reference 0 Test"},
+   {"mm": [55.3, 21.4, 93.5, 26.7], "text": "D491OO1 /SCALE6-7"},
+   {"mm": [160.2, 18.4, 171.0, 24.8], "text": "3-4"}
+  ],
+  "scale": "OPTONS"
+ },
+ "title_block": {
+  "mm": [22.9, 12.7, 202.6, 421.0],
+  "from": "title-block words (training set)",
+  "text": [
+   "WARD-BECK SYSTEMS LTD",
+   "SCALE OPTONS",
+   "M43M43A PEAKPRQGRAM METER",
+   "dB",
+   "Fig: 1-6",
+   "METER SCALE 6",
+   "Reference 0",
+   "TEST",
+   "dB",
+   "WE",
+   "Fig: 1-7",
+   "METER SCALE 7",
+   "Reference 0 Test",
+   "D491OO1 /SCALE6-7",
+   "3-4"
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 338 × 432 mm, 1568 × 2000 px traced (0.216 mm/px); scale OPTONS",
+  "- **Ink extent:** 1–333 mm across, 0–425 mm up",
+  "- **Outlines:** line 53 rings, 1,041 straight (5,803 mm) / 141 curved (222 mm); text 163 rings, 1,691 straight (2,135 mm) / 497 curved (764 mm); tb 66 rings, 678 straight (1,198 mm) / 135 curved (219 mm)",
+  "- **Circles and arcs:** 2 circles, 0 arcs; largest r 3.7 @ (248.2, 266.6), r 3.7 @ (248.1, 101.0)",
+  "- **Closed boxes:** 6; named: +12 dB; +12 dB; TEST +12 dB WE; TEST +12 dB WE",
+  "- **Words (OCR):** 18 in 17 lines: WARD-BECK SYSTEMS LTD · SCALE OPTONS · M43M43A PEAKPRQGRAM METER · +12 · dB · Fig: 1-6 · METER SCALE 6 · Reference 0 · TEST · +12 · dB · WE",
+  "- **Title block:** (23, 13)–(203, 421) mm: WARD-BECK SYSTEMS LTD · SCALE OPTONS · M43M43A PEAKPRQGRAM METER · dB · Fig: 1-6 · METER SCALE 6 · Reference 0 · TEST · dB · WE · Fig: 1-7 · METER SCALE 7 · Reference 0 Test · D491OO1 /SCALE6-7 · 3-4"
+ ]
+}

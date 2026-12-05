@@ -1,0 +1,99 @@
+{
+ "drawing": "Products/METERING/MP1/1992 - MP1 - MP2-MP3-MP4 Meter Panels.pdf",
+ "page": 17,
+ "version": 1,
+ "trace": "_traces/74df0990e11691f7-p17.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1568, 2000],
+  "mm": [338.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "17", "pages": "42"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [5.8, 17.9, 303.6, 425.8],
+ "outlines": {
+  "line": {"rings": 45, "straight": {"n": 1057, "mm": 5908.4}, "curved": {"n": 108, "mm": 192.0}},
+  "text": {"rings": 204, "straight": {"n": 1979, "mm": 2488.5}, "curved": {"n": 566, "mm": 884.1}},
+  "tb": {"rings": 49, "straight": {"n": 556, "mm": 984.7}, "curved": {"n": 125, "mm": 206.1}}
+ },
+ "circles": [
+  {"c": [246.0, 99.9], "r": 3.6, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [245.9, 265.1], "r": 3.6, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}
+ ],
+ "boxes": [
+  {"mm": [75.6, 230.4, 256.3, 347.0], "w": 180.7, "h": 116.6, "from": "ring", "words": ["+12", "+16", "+20", "dBm 600n", "WE"]},
+  {"mm": [82.5, 277.0, 249.6, 340.3], "w": 167.1, "h": 63.3, "from": "ring", "words": ["+12", "+16", "+20", "dBm 600n", "WE"]},
+  {"mm": [76.4, 231.1, 255.4, 270.5], "w": 179.0, "h": 39.5, "from": "ring"},
+  {"mm": [75.6, 65.0, 256.7, 181.9], "w": 181.1, "h": 116.9, "from": "ring", "words": ["REF", "+12", "+16", "dBu", "WE"]},
+  {"mm": [82.5, 111.7, 249.6, 175.0], "w": 167.1, "h": 63.4, "from": "ring", "words": ["REF", "+12", "+16", "dBu", "WE"]},
+  {"mm": [76.4, 65.9, 255.6, 105.1], "w": 179.2, "h": 39.2, "from": "ring"}
+ ],
+ "text": {
+  "words": 23,
+  "lines": [
+   {"mm": [27.4, 401.6, 146.6, 410.2], "text": "WARD-BECK SYSTEMS LTD"},
+   {"mm": [139.3, 378.9, 193.7, 386.6], "text": "SCALE QPTIONS"},
+   {"mm": [109.9, 367.2, 223.5, 375.2], "text": "M433M434 PEAK_PRQGRAM METER"},
+   {"mm": [179.2, 320.0, 206.2, 330.0], "text": "+12 +16"},
+   {"mm": [209.9, 314.8, 224.3, 323.4], "text": "+20"},
+   {"mm": [147.9, 297.3, 184.6, 305.5], "text": "dBm 600n"},
+   {"mm": [157.2, 285.9, 169.0, 290.2], "text": "WE"},
+   {"mm": [155.4, 213.3, 168.6, 222.9], "text": "Fig:"},
+   {"mm": [140.6, 209.0, 187.2, 216.2], "text": "METER SCALE"},
+   {"mm": [100.8, 202.5, 232.5, 210.0], "text": "Reference +8 with +16 t0 +24 yellow marker"},
+   {"mm": [158.7, 163.7, 173.4, 171.1], "text": "REF"},
+   {"mm": [193.7, 154.4, 206.2, 162.0], "text": "+12"},
+   {"mm": [208.8, 149.4, 222.8, 158.0], "text": "+16"},
+   {"mm": [158.7, 132.1, 173.8, 140.3], "text": "dBu"},
+   {"mm": [157.2, 120.0, 169.0, 125.3], "text": "WE"},
+   {"mm": [154.8, 52.2, 178.5, 59.9], "text": "Fig: 1-5"},
+   {"mm": [140.3, 47.1, 193.2, 54.0], "text": "METER SCALE 5"},
+   {"mm": [100.8, 41.0, 188.9, 47.5], "text": "Reference +4 with +2 to +20"},
+   {"mm": [188.9, 39.9, 232.5, 48.6], "text": "yellow marker"},
+   {"mm": [53.8, 20.3, 92.6, 25.6], "text": "DADIOOI /SCALEA 5"},
+   {"mm": [158.7, 16.8, 169.5, 23.8], "text": "3-3"}
+  ],
+  "scale": "QPTIONS"
+ },
+ "title_block": {
+  "mm": [20.8, 11.6, 200.4, 418.8],
+  "from": "title-block words (training set)",
+  "text": [
+   "WARD-BECK SYSTEMS LTD",
+   "SCALE QPTIONS",
+   "M433M434 PEAK_PRQGRAM METER",
+   "+12 +16",
+   "dBm 600n",
+   "WE",
+   "Fig:",
+   "METER SCALE",
+   "Reference +8 with +16 t0 +24 yellow marker",
+   "REF",
+   "+12",
+   "dBu",
+   "WE",
+   "Fig: 1-5",
+   "METER SCALE 5",
+   "Reference +4 with +2 to +20",
+   "DADIOOI /SCALEA 5",
+   "3-3"
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 338 × 432 mm, 1568 × 2000 px traced (0.216 mm/px); scale QPTIONS",
+  "- **Ink extent:** 6–304 mm across, 18–426 mm up",
+  "- **Outlines:** line 45 rings, 1,057 straight (5,908 mm) / 108 curved (192 mm); text 204 rings, 1,979 straight (2,488 mm) / 566 curved (884 mm); tb 49 rings, 556 straight (985 mm) / 125 curved (206 mm)",
+  "- **Circles and arcs:** 2 circles, 0 arcs; largest r 3.6 @ (246.0, 99.9), r 3.6 @ (245.9, 265.1)",
+  "- **Closed boxes:** 6; named: +12 +16 +20 dBm 600n WE; +12 +16 +20 dBm 600n WE; REF +12 +16 dBu WE; REF +12 +16 dBu WE",
+  "- **Words (OCR):** 23 in 21 lines: WARD-BECK SYSTEMS LTD · SCALE QPTIONS · M433M434 PEAK_PRQGRAM METER · +12 +16 · +20 · dBm 600n · WE · Fig: · METER SCALE · Reference +8 with +16 t0 +24 yellow marker · REF · +12",
+  "- **Title block:** (21, 12)–(200, 419) mm: WARD-BECK SYSTEMS LTD · SCALE QPTIONS · M433M434 PEAK_PRQGRAM METER · +12 +16 · dBm 600n · WE · Fig: · METER SCALE · Reference +8 with +16 t0 +24 yellow marker · REF · +12 · dBu · WE · Fig: 1-5 · METE"
+ ]
+}

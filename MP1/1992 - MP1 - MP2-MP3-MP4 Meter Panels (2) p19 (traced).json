@@ -1,0 +1,68 @@
+{
+ "drawing": "Products/METERING/MP1/1992 - MP1 - MP2-MP3-MP4 Meter Panels (2).pdf",
+ "page": 19,
+ "version": 1,
+ "trace": "_traces/bc0aa2c4d4d1ae86-p19.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1568, 2000],
+  "mm": [338.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "19", "pages": "42"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.2, 0.0, 313.5, 425.3],
+ "outlines": {
+  "line": {"rings": 153, "straight": {"n": 1733, "mm": 5043.0}, "curved": {"n": 353, "mm": 562.0}},
+  "text": {"rings": 96, "straight": {"n": 741, "mm": 1016.5}, "curved": {"n": 207, "mm": 329.1}},
+  "tb": {"rings": 21, "straight": {"n": 256, "mm": 375.8}, "curved": {"n": 57, "mm": 88.4}}
+ },
+ "circles": [
+  {"c": [166.9, 247.1], "r": 5.5, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [87.0, 265.2], "r": 3.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [246.7, 265.5], "r": 3.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}
+ ],
+ "boxes": [
+  {"mm": [76.2, 230.4, 257.2, 347.4], "w": 181.0, "h": 117.0, "from": "ring", "words": ["-16", "-12", ";2Z,\\", "TEST"]},
+  {"mm": [83.1, 277.2, 250.2, 340.5], "w": 167.1, "h": 63.3, "from": "ring", "words": ["-16", "-12", ";2Z,\\", "TEST"]},
+  {"mm": [77.3, 231.2, 256.3, 270.6], "w": 179.0, "h": 39.3, "from": "ring"}
+ ],
+ "text": {
+  "words": 33,
+  "lines": [
+   {"mm": [29.8, 400.3, 148.1, 407.2], "text": "WARD-BECK SYSTEMS lTD."},
+   {"mm": [142.9, 379.6, 149.2, 384.1], "text": "SC"},
+   {"mm": [160.0, 379.1, 193.9, 385.4], "text": "11 OPTIONS"},
+   {"mm": [119.0, 366.8, 222.8, 371.4], "text": "4B1 M4 34 PEAK PROGR AM METER"},
+   {"mm": [129.8, 321.7, 152.9, 328.4], "text": "-16 -12"},
+   {"mm": [109.5, 307.7, 140.8, 325.6], "text": ";2Z,\\"},
+   {"mm": [159.6, 297.3, 179.0, 304.5], "text": "TEST"},
+   {"mm": [157.6, 206.4, 177.0, 211.9], "text": "Fig. l·g"},
+   {"mm": [143.4, 199.7, 182.9, 205.2], "text": "MITER SCAL"},
+   {"mm": [104.3, 193.4, 131.9, 198.7], "text": "ae rerence"},
+   {"mm": [142.1, 193.4, 180.7, 198.7], "text": "Tcst ith to"},
+   {"mm": [191.9, 193.4, 230.6, 198.7], "text": "yello mar kcr"},
+   {"mm": [281.3, 65.6, 302.5, 74.7], "text": "ps"},
+   {"mm": [269.7, 54.0, 291.7, 65.5], "text": "BS"},
+   {"mm": [247.0, 31.3, 265.8, 38.5], "text": "tp"},
+   {"mm": [239.9, 24.2, 261.0, 31.4], "text": "ht"}
+  ]
+ },
+ "title_block": {"mm": [23.1, 391.6, 132.4, 415.7], "from": "title-block words (training set)", "text": ["WARD-BECK SYSTEMS lTD."]},
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 338 × 432 mm, 1568 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–314 mm across, 0–425 mm up",
+  "- **Outlines:** line 153 rings, 1,733 straight (5,043 mm) / 353 curved (562 mm); text 96 rings, 741 straight (1,016 mm) / 207 curved (329 mm); tb 21 rings, 256 straight (376 mm) / 57 curved (88.4 mm)",
+  "- **Circles and arcs:** 3 circles, 0 arcs; largest r 5.5 @ (166.9, 247.1), r 3.7 @ (87.0, 265.2), r 3.7 @ (246.7, 265.5)",
+  "- **Closed boxes:** 3; named: -16 -12 ;2Z,\\ TEST; -16 -12 ;2Z,\\ TEST",
+  "- **Words (OCR):** 33 in 16 lines: WARD-BECK SYSTEMS lTD. · SC · 11 OPTIONS · 4B1 M4 34 PEAK PROGR AM METER · -16 -12 · ;2Z,\\ · TEST · Fig. l·g · MITER SCAL · ae rerence · Tcst ith to · yello mar kcr",
+  "- **Title block:** (23, 392)–(132, 416) mm: WARD-BECK SYSTEMS lTD."
+ ]
+}

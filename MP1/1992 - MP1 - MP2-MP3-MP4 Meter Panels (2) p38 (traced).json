@@ -1,0 +1,61 @@
+{
+ "drawing": "Products/METERING/MP1/1992 - MP1 - MP2-MP3-MP4 Meter Panels (2).pdf",
+ "page": 38,
+ "version": 1,
+ "trace": "_traces/bc0aa2c4d4d1ae86-p38.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1568, 2000],
+  "mm": [338.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "38", "pages": "42"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.2, 0.0, 336.8, 422.9],
+ "outlines": {
+  "line": {"rings": 110, "straight": {"n": 1330, "mm": 2850.8}, "curved": {"n": 331, "mm": 531.2}},
+  "text": {"rings": 118, "straight": {"n": 1353, "mm": 1634.5}, "curved": {"n": 406, "mm": 617.3}},
+  "tb": {"rings": 21, "straight": {"n": 230, "mm": 321.8}, "curved": {"n": 72, "mm": 135.5}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 30,
+  "lines": [
+   {"mm": [35.0, 403.7, 154.4, 410.7], "text": "WARD- BECK SYSTEMS lTD."},
+   {"mm": [127.4, 373.9, 203.8, 380.2], "text": "P2 CONNECTOR LAYOUT"},
+   {"mm": [128.7, 360.1, 205.5, 366.1], "text": "\"'435/14436 VU WETER"},
+   {"mm": [181.6, 316.3, 199.3, 322.3], "text": "LAMP"},
+   {"mm": [201.9, 316.3, 228.6, 322.5], "text": "VOLTAGE"},
+   {"mm": [113.3, 232.5, 209.4, 238.8], "text": "TYPICAL MATING CONNECTOR"},
+   {"mm": [210.9, 232.7, 217.2, 238.7], "text": "J2"},
+   {"mm": [62.0, 202.7, 80.3, 208.5], "text": "CRDlP"},
+   {"mm": [85.3, 202.7, 102.3, 208.7], "text": "TYPE"},
+   {"mm": [178.3, 186.8, 247.0, 193.0], "text": "(Mini-Latch Housing)"},
+   {"mm": [63.3, 185.5, 78.8, 191.7], "text": "B'RG"},
+   {"mm": [63.3, 172.7, 81.4, 179.0], "text": "BERG"},
+   {"mm": [182.0, 172.7, 248.5, 179.0], "text": "(Nini-PV Te rminals)"},
+   {"mm": [281.3, 65.6, 302.5, 74.7], "text": "ps"},
+   {"mm": [269.7, 54.0, 291.7, 65.5], "text": "BS"},
+   {"mm": [247.0, 31.3, 265.8, 38.5], "text": "tp"},
+   {"mm": [239.9, 24.2, 261.0, 31.4], "text": "ht"},
+   {"mm": [159.1, 17.5, 171.6, 23.7], "text": "6-2"}
+  ]
+ },
+ "title_block": {"mm": [28.3, 395.1, 138.4, 419.4], "from": "title-block words (training set)", "text": ["WARD- BECK SYSTEMS lTD."]},
+ "dots": [{"c": [136.7, 191.5], "r": 0.7, "lines": 0}],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 338 × 432 mm, 1568 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–337 mm across, 0–423 mm up",
+  "- **Outlines:** line 110 rings, 1,330 straight (2,851 mm) / 331 curved (531 mm); text 118 rings, 1,353 straight (1,634 mm) / 406 curved (617 mm); tb 21 rings, 230 straight (322 mm) / 72 curved (136 mm)",
+  "- **Dots (junctions):** 1",
+  "- **Words (OCR):** 30 in 18 lines: WARD- BECK SYSTEMS lTD. · P2 CONNECTOR LAYOUT · \"'435/14436 VU WETER · LAMP · VOLTAGE · TYPICAL MATING CONNECTOR · J2 · CRDlP · TYPE · (Mini-Latch Housing) · B'RG · BERG",
+  "- **Title block:** (28, 395)–(138, 419) mm: WARD- BECK SYSTEMS lTD."
+ ]
+}

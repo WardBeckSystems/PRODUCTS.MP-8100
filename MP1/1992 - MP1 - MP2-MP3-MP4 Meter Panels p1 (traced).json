@@ -1,0 +1,61 @@
+{
+ "drawing": "Products/METERING/MP1/1992 - MP1 - MP2-MP3-MP4 Meter Panels.pdf",
+ "page": 1,
+ "version": 1,
+ "trace": "_traces/74df0990e11691f7-p1.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1568, 2000],
+  "mm": [338.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "1", "pages": "42"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.4, 0.0, 308.3, 426.4],
+ "outlines": {
+  "line": {"rings": 24, "straight": {"n": 237, "mm": 917.2}, "curved": {"n": 18, "mm": 26.1}},
+  "text": {"rings": 165, "straight": {"n": 1572, "mm": 1941.9}, "curved": {"n": 493, "mm": 768.7}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 9,
+  "lines": [
+   {"mm": [189.3, 401.6, 305.3, 408.5], "text": "841 Progress Avenue, Scarborough, Ontario MIH 2X4"},
+   {"mm": [31.7, 397.5, 150.7, 408.0], "text": "WARD-BECK SYSTEMS LTD"},
+   {"mm": [190.0, 396.8, 233.6, 403.3], "text": "Fax: (416) 438-3865"},
+   {"mm": [248.3, 396.2, 305.5, 402.7], "text": "Telephone: (416) 438-6550"},
+   {"mm": [126.9, 232.3, 214.8, 241.9], "text": "MPI, MP2, MP3, MP4"},
+   {"mm": [137.5, 215.5, 203.8, 224.1], "text": "METER PANELS"},
+   {"mm": [191.7, 60.9, 249.1, 68.1], "text": "MANUAL ISSUE #2"},
+   {"mm": [191.3, 47.5, 236.4, 54.7], "text": "January 8, 1992"},
+   {"mm": [36.1, 15.1, 93.3, 22.1], "text": "Mw900O2 /MPItoMPA WP"}
+  ]
+ },
+ "title_block": {
+  "mm": [25.1, 52.3, 256.0, 416.7],
+  "from": "title-block words (training set)",
+  "text": [
+   "841 Progress Avenue, Scarborough, Ontario MIH 2X4",
+   "WARD-BECK SYSTEMS LTD",
+   "Fax: (416) 438-3865",
+   "MPI, MP2, MP3, MP4",
+   "METER PANELS",
+   "MANUAL ISSUE #2"
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 338 × 432 mm, 1568 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–308 mm across, 0–426 mm up",
+  "- **Outlines:** line 24 rings, 237 straight (917 mm) / 18 curved (26.1 mm); text 165 rings, 1,572 straight (1,942 mm) / 493 curved (769 mm)",
+  "- **Words (OCR):** 9 in 9 lines: 841 Progress Avenue, Scarborough, Ontario MIH 2X4 · WARD-BECK SYSTEMS LTD · Fax: (416) 438-3865 · Telephone: (416) 438-6550 · MPI, MP2, MP3, MP4 · METER PANELS · MANUAL ISSUE #2 · January 8, 1992 · Mw900O2 /MPItoMPA WP",
+  "- **Title block:** (25, 52)–(256, 417) mm: 841 Progress Avenue, Scarborough, Ontario MIH 2X4 · WARD-BECK SYSTEMS LTD · Fax: (416) 438-3865 · MPI, MP2, MP3, MP4 · METER PANELS · MANUAL ISSUE #2"
+ ]
+}

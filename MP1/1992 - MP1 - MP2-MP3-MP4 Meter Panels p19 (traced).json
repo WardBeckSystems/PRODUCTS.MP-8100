@@ -1,0 +1,78 @@
+{
+ "drawing": "Products/METERING/MP1/1992 - MP1 - MP2-MP3-MP4 Meter Panels.pdf",
+ "page": 19,
+ "version": 1,
+ "trace": "_traces/74df0990e11691f7-p19.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1568, 2000],
+  "mm": [338.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "19", "pages": "42"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.2, 0.0, 306.6, 425.3],
+ "outlines": {
+  "line": {"rings": 48, "straight": {"n": 754, "mm": 3556.1}, "curved": {"n": 85, "mm": 127.1}},
+  "text": {"rings": 149, "straight": {"n": 1449, "mm": 1903.4}, "curved": {"n": 417, "mm": 640.9}},
+  "tb": {"rings": 31, "straight": {"n": 281, "mm": 530.8}, "curved": {"n": 58, "mm": 107.5}}
+ },
+ "circles": [{"c": [246.7, 265.5], "r": 3.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}],
+ "boxes": [
+  {"mm": [76.2, 230.4, 257.2, 347.4], "w": 181.0, "h": 117.0, "from": "ring", "words": ["-16 -12", "-20", "TEST", "WE"]},
+  {"mm": [83.1, 277.2, 250.2, 340.5], "w": 167.1, "h": 63.3, "from": "ring", "words": ["-16 -12", "-20", "TEST", "WE"]},
+  {"mm": [77.3, 231.2, 256.3, 270.6], "w": 179.0, "h": 39.3, "from": "ring"}
+ ],
+ "text": {
+  "words": 12,
+  "lines": [
+   {"mm": [29.1, 400.5, 147.2, 409.4], "text": "WARD-BECK SYSTEMS LTD"},
+   {"mm": [141.4, 378.9, 194.7, 386.6], "text": "SCALE QPTIONS"},
+   {"mm": [112.7, 366.0, 223.9, 373.6], "text": "M433/M434 PEAKPROGRAMMETER"},
+   {"mm": [128.7, 320.8, 153.5, 330.7], "text": "-16 -12"},
+   {"mm": [113.3, 317.4, 126.7, 325.0], "text": "-20"},
+   {"mm": [158.7, 297.9, 178.1, 306.1], "text": "TEST"},
+   {"mm": [156.1, 285.9, 169.5, 291.1], "text": "WE"},
+   {"mm": [156.5, 205.5, 179.2, 213.2], "text": "Fig: 1-8"},
+   {"mm": [142.5, 200.4, 193.7, 206.8], "text": "METER SCALE 8"},
+   {"mm": [103.0, 192.6, 232.5, 200.7], "text": "Reference -8 Test with 0 to +6 yellow marker"},
+   {"mm": [55.3, 20.3, 88.7, 25.6], "text": "DA9IOO1 /SCALEB"},
+   {"mm": [162.4, 15.5, 173.2, 22.0], "text": "3-5"}
+  ],
+  "scale": "QPTIONS"
+ },
+ "title_block": {
+  "mm": [22.4, 11.6, 201.5, 418.0],
+  "from": "title-block words (training set)",
+  "text": [
+   "WARD-BECK SYSTEMS LTD",
+   "SCALE QPTIONS",
+   "M433/M434 PEAKPROGRAMMETER",
+   "-16 -12",
+   "-20",
+   "TEST",
+   "WE",
+   "Fig: 1-8",
+   "METER SCALE 8",
+   "Reference -8 Test with 0 to +6 yellow marker",
+   "DA9IOO1 /SCALEB",
+   "3-5"
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 338 × 432 mm, 1568 × 2000 px traced (0.216 mm/px); scale QPTIONS",
+  "- **Ink extent:** 0–307 mm across, 0–425 mm up",
+  "- **Outlines:** line 48 rings, 754 straight (3,556 mm) / 85 curved (127 mm); text 149 rings, 1,449 straight (1,903 mm) / 417 curved (641 mm); tb 31 rings, 281 straight (531 mm) / 58 curved (108 mm)",
+  "- **Circles and arcs:** 1 circles, 0 arcs; largest r 3.7 @ (246.7, 265.5)",
+  "- **Closed boxes:** 3; named: -16 -12 -20 TEST WE; -16 -12 -20 TEST WE",
+  "- **Words (OCR):** 12 in 12 lines: WARD-BECK SYSTEMS LTD · SCALE QPTIONS · M433/M434 PEAKPROGRAMMETER · -16 -12 · -20 · TEST · WE · Fig: 1-8 · METER SCALE 8 · Reference -8 Test with 0 to +6 yellow marker · DA9IOO1 /SCALEB · 3-5",
+  "- **Title block:** (22, 12)–(202, 418) mm: WARD-BECK SYSTEMS LTD · SCALE QPTIONS · M433/M434 PEAKPROGRAMMETER · -16 -12 · -20 · TEST · WE · Fig: 1-8 · METER SCALE 8 · Reference -8 Test with 0 to +6 yellow marker · DA9IOO1 /SCALEB · 3-5"
+ ]
+}

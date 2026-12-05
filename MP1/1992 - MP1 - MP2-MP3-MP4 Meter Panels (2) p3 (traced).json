@@ -1,0 +1,53 @@
+{
+ "drawing": "Products/METERING/MP1/1992 - MP1 - MP2-MP3-MP4 Meter Panels (2).pdf",
+ "page": 3,
+ "version": 1,
+ "trace": "_traces/bc0aa2c4d4d1ae86-p3.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1568, 2000],
+  "mm": [338.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "3", "pages": "42"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.4, 0.0, 313.7, 426.0],
+ "outlines": {
+  "line": {"rings": 83, "straight": {"n": 834, "mm": 1859.6}, "curved": {"n": 184, "mm": 322.0}},
+  "text": {"rings": 16, "straight": {"n": 118, "mm": 169.5}, "curved": {"n": 38, "mm": 58.5}}
+ },
+ "circles": [{"c": [174.8, 235.7], "r": 2.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}],
+ "boxes": [
+  {"mm": [169.9, 233.6, 172.3, 237.9], "w": 2.4, "h": 4.3, "from": "ring"},
+  {"mm": [184.6, 233.3, 186.8, 237.9], "w": 2.2, "h": 4.6, "from": "ring"},
+  {"mm": [141.0, 221.7, 143.4, 226.0], "w": 2.4, "h": 4.3, "from": "ring"}
+ ],
+ "text": {
+  "words": 16,
+  "lines": [
+   {"mm": [45.6, 398.1, 113.6, 405.1], "text": "RD ECK SY STE"},
+   {"mm": [132.6, 398.1, 147.5, 405.1], "text": "LTO"},
+   {"mm": [153.7, 231.9, 181.1, 237.2], "text": "SECT ION"},
+   {"mm": [131.5, 220.0, 205.1, 225.3], "text": "MAIN FR AME ASS EMBL"},
+   {"mm": [281.3, 65.6, 302.5, 74.7], "text": "ps"},
+   {"mm": [269.7, 54.0, 291.7, 65.5], "text": "BS"},
+   {"mm": [247.0, 31.3, 265.8, 38.5], "text": "tp"},
+   {"mm": [239.9, 24.2, 261.0, 31.4], "text": "ht"}
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 338 × 432 mm, 1568 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–314 mm across, 0–426 mm up",
+  "- **Outlines:** line 83 rings, 834 straight (1,860 mm) / 184 curved (322 mm); text 16 rings, 118 straight (170 mm) / 38 curved (58.5 mm)",
+  "- **Circles and arcs:** 1 circles, 0 arcs; largest r 2.4 @ (174.8, 235.7)",
+  "- **Closed boxes:** 3",
+  "- **Words (OCR):** 16 in 8 lines: RD ECK SY STE · LTO · SECT ION · MAIN FR AME ASS EMBL · ps · BS · tp · ht"
+ ]
+}

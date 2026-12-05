@@ -1,0 +1,44 @@
+{
+ "drawing": "Products/METERING/MP1/1992 - MP1 - MP2-MP3-MP4 Meter Panels.pdf",
+ "page": 12,
+ "version": 1,
+ "trace": "_traces/74df0990e11691f7-p12.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1568, 2000],
+  "mm": [338.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "12", "pages": "42"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [9.1, 18.4, 309.8, 425.8],
+ "outlines": {
+  "line": {"rings": 20, "straight": {"n": 200, "mm": 736.3}, "curved": {"n": 16, "mm": 20.7}},
+  "text": {"rings": 98, "straight": {"n": 904, "mm": 1118.7}, "curved": {"n": 286, "mm": 446.0}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 5,
+  "lines": [
+   {"mm": [33.2, 400.3, 155.2, 409.9], "text": "WARD-BECK SYSTEMS LTD:"},
+   {"mm": [113.3, 233.6, 230.4, 241.3], "text": "M433/M434 PEAK PROGRAM METERS"},
+   {"mm": [240.1, 70.8, 265.3, 77.3], "text": "Lssue#L"},
+   {"mm": [239.2, 64.3, 275.7, 71.8], "text": "July 3, 199 1"},
+   {"mm": [38.6, 18.1, 99.5, 23.9], "text": "Mw90O0? /MPITOMPA WP"}
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 338 × 432 mm, 1568 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 9–310 mm across, 18–426 mm up",
+  "- **Outlines:** line 20 rings, 200 straight (736 mm) / 16 curved (20.7 mm); text 98 rings, 904 straight (1,119 mm) / 286 curved (446 mm)",
+  "- **Words (OCR):** 5 in 5 lines: WARD-BECK SYSTEMS LTD: · M433/M434 PEAK PROGRAM METERS · Lssue#L · July 3, 199 1 · Mw90O0? /MPITOMPA WP"
+ ]
+}

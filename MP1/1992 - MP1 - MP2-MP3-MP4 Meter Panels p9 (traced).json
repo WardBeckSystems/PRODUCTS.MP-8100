@@ -1,0 +1,84 @@
+{
+ "drawing": "Products/METERING/MP1/1992 - MP1 - MP2-MP3-MP4 Meter Panels.pdf",
+ "page": 9,
+ "version": 1,
+ "trace": "_traces/74df0990e11691f7-p9.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1568, 2000],
+  "mm": [338.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "9", "pages": "42"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [3.2, 39.1, 338.6, 407.0],
+ "outlines": {
+  "line": {"rings": 307, "straight": {"n": 4135, "mm": 12962.7}, "curved": {"n": 567, "mm": 1330.1}},
+  "text": {"rings": 176, "straight": {"n": 1495, "mm": 2032.3}, "curved": {"n": 353, "mm": 568.3}}
+ },
+ "circles": [
+  {"c": [137.3, 56.4], "r": 16.0, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 1.0},
+  {"c": [137.4, 56.5], "r": 12.8, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 3.6},
+  {"c": [137.5, 56.2], "r": 9.3, "kind": "circle", "span": 360, "from": ["outline", "outline (one edge)"]},
+  {"c": [57.7, 206.7], "r": 1.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [132.5, 59.4], "r": 1.6, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}
+ ],
+ "boxes": [
+  {"mm": [52.0, 343.5, 92.1, 359.3], "w": 40.1, "h": 15.8, "from": "ring"},
+  {"mm": [183.5, 342.8, 222.4, 358.4], "w": 38.9, "h": 15.5, "from": "ring"},
+  {"mm": [52.2, 335.5, 91.8, 343.1], "w": 39.5, "h": 7.6, "from": "ring"},
+  {"mm": [183.5, 334.9, 222.4, 342.4], "w": 38.9, "h": 7.6, "from": "ring"},
+  {"mm": [52.0, 297.6, 91.8, 323.2], "w": 39.7, "h": 25.6, "from": "ring"},
+  {"mm": [183.3, 297.1, 222.4, 322.6], "w": 39.1, "h": 25.5, "from": "ring"},
+  {"mm": [82.0, 286.1, 89.6, 297.1], "w": 7.6, "h": 11.0, "from": "ring"},
+  {"mm": [212.7, 285.4, 220.6, 296.4], "w": 8.0, "h": 11.0, "from": "ring"},
+  {"mm": [82.0, 281.3, 89.6, 285.4], "w": 7.6, "h": 4.1, "from": "ring"},
+  {"mm": [212.7, 280.7, 220.8, 284.8], "w": 8.2, "h": 4.1, "from": "ring"},
+  {"mm": [82.0, 244.8, 89.6, 280.7], "w": 7.6, "h": 35.8, "from": "ring"},
+  {"mm": [212.5, 244.2, 220.6, 280.0], "w": 8.2, "h": 35.8, "from": "ring"},
+  {"mm": [82.0, 236.8, 89.6, 244.2], "w": 7.6, "h": 7.3, "from": "ring"},
+  {"mm": [212.7, 236.2, 220.4, 243.5], "w": 7.8, "h": 7.3, "from": "ring"},
+  {"mm": [211.8, 176.0, 223.2, 180.3], "w": 11.4, "h": 4.3, "from": "ring"},
+  {"mm": [247.9, 175.6, 259.3, 180.1], "w": 11.4, "h": 4.5, "from": "ring"},
+  {"mm": [283.3, 175.7, 294.9, 180.1], "w": 11.7, "h": 4.3, "from": "ring"},
+  {"mm": [318.9, 176.0, 330.1, 180.1], "w": 11.2, "h": 4.1, "from": "ring"},
+  {"mm": [45.6, 96.3, 77.5, 115.7], "w": 32.0, "h": 19.4, "from": "ring", "words": ["AC/0C", "ADAPTER"]},
+  {"mm": [179.0, 42.7, 184.8, 69.7], "w": 5.8, "h": 27.0, "from": "ring"},
+  {"mm": [220.6, 51.8, 231.0, 54.2], "w": 10.4, "h": 2.4, "from": "ring"}
+ ],
+ "text": {
+  "words": 20,
+  "lines": [
+   {"mm": [52.2, 389.9, 92.6, 397.8], "text": "M433 PPM"},
+   {"mm": [186.8, 389.3, 220.2, 397.2], "text": "M435 VU"},
+   {"mm": [311.8, 389.3, 334.9, 397.2], "text": "M4331"},
+   {"mm": [41.9, 289.5, 55.5, 296.0], "text": "P1-1"},
+   {"mm": [165.4, 289.5, 180.5, 295.0], "text": "P1-2"},
+   {"mm": [296.0, 288.9, 311.1, 294.4], "text": "P1-2"},
+   {"mm": [252.8, 244.2, 267.9, 249.7], "text": "+24v"},
+   {"mm": [249.8, 236.2, 271.4, 241.7], "text": "COMMON"},
+   {"mm": [23.5, 191.5, 38.6, 198.0], "text": "0.75A"},
+   {"mm": [51.4, 129.5, 66.5, 149.5], "text": "18"},
+   {"mm": [207.5, 144.7, 264.9, 152.6], "text": "METER #1 METER"},
+   {"mm": [279.2, 144.7, 334.9, 152.6], "text": "METER #3 METER"},
+   {"mm": [52.9, 107.1, 71.2, 113.6], "text": "AC/0C"},
+   {"mm": [50.5, 99.1, 73.6, 104.6], "text": "ADAPTER"},
+   {"mm": [114.0, 77.3, 290.4, 86.9], "text": "LAYOUT SHOWN FOR PREH CONNECTOR No. 71430-020."}
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 338 × 432 mm, 1568 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 3–339 mm across, 39–407 mm up",
+  "- **Outlines:** line 307 rings, 4,135 straight (12,963 mm) / 567 curved (1,330 mm); text 176 rings, 1,495 straight (2,032 mm) / 353 curved (568 mm)",
+  "- **Circles and arcs:** 5 circles, 0 arcs; largest r 16.0 @ (137.3, 56.4), r 12.8 @ (137.4, 56.5), r 9.3 @ (137.5, 56.2), r 1.7 @ (57.7, 206.7)",
+  "- **Closed boxes:** 21; named: AC/0C ADAPTER",
+  "- **Words (OCR):** 20 in 15 lines: M433 PPM · M435 VU · M4331 · P1-1 · P1-2 · P1-2 · +24v · COMMON · 0.75A · 18 · METER #1 METER · METER #3 METER"
+ ]
+}

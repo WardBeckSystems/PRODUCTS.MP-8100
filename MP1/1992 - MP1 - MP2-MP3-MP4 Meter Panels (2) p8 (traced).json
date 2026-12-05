@@ -1,0 +1,87 @@
+{
+ "drawing": "Products/METERING/MP1/1992 - MP1 - MP2-MP3-MP4 Meter Panels (2).pdf",
+ "page": 8,
+ "version": 1,
+ "trace": "_traces/bc0aa2c4d4d1ae86-p8.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1568, 2000],
+  "mm": [338.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "8", "pages": "42"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.4, 15.8, 333.3, 425.8],
+ "outlines": {
+  "line": {"rings": 244, "straight": {"n": 3789, "mm": 11232.8}, "curved": {"n": 689, "mm": 1047.9}},
+  "text": {"rings": 27, "straight": {"n": 286, "mm": 413.9}, "curved": {"n": 75, "mm": 121.7}},
+  "tb": {"rings": 2, "straight": {"n": 11, "mm": 22.3}, "curved": {"n": 3, "mm": 4.2}}
+ },
+ "circles": [
+  {"c": [241.5, 125.8], "r": 1.8, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [191.2, 125.7], "r": 1.8, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [90.5, 125.8], "r": 1.8, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [189.9, 106.3], "r": 1.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}
+ ],
+ "boxes": [
+  {"mm": [252.8, 258.2, 259.5, 264.7], "w": 6.7, "h": 6.5, "from": "ring"},
+  {"mm": [226.5, 252.2, 231.9, 256.9], "w": 5.4, "h": 4.7, "from": "ring"},
+  {"mm": [139.5, 252.0, 142.1, 254.5], "w": 2.6, "h": 2.6, "from": "ring"},
+  {"mm": [144.0, 252.0, 146.6, 254.5], "w": 2.6, "h": 2.6, "from": "ring"},
+  {"mm": [148.5, 252.0, 151.1, 254.5], "w": 2.6, "h": 2.6, "from": "ring"},
+  {"mm": [171.2, 252.0, 173.8, 254.5], "w": 2.6, "h": 2.6, "from": "ring"},
+  {"mm": [189.1, 252.0, 191.7, 254.5], "w": 2.6, "h": 2.6, "from": "ring"},
+  {"mm": [193.4, 252.0, 196.5, 254.5], "w": 3.0, "h": 2.6, "from": "ring"},
+  {"mm": [134.5, 252.0, 137.5, 254.3], "w": 3.0, "h": 2.4, "from": "ring"},
+  {"mm": [162.1, 252.0, 164.7, 254.3], "w": 2.6, "h": 2.4, "from": "ring"},
+  {"mm": [166.7, 252.0, 169.3, 254.3], "w": 2.6, "h": 2.4, "from": "ring"},
+  {"mm": [67.4, 221.3, 265.6, 244.6], "w": 198.2, "h": 23.3, "from": "ring"},
+  {"mm": [63.0, 209.9, 268.1, 220.7], "w": 205.1, "h": 10.8, "from": "ring"},
+  {"mm": [218.7, 204.7, 265.8, 209.5], "w": 47.1, "h": 4.8, "from": "ring"},
+  {"mm": [67.6, 204.5, 114.9, 209.4], "w": 47.3, "h": 4.9, "from": "ring"},
+  {"mm": [117.9, 204.5, 165.4, 209.2], "w": 47.5, "h": 4.7, "from": "ring"},
+  {"mm": [168.4, 204.5, 215.7, 209.2], "w": 47.3, "h": 4.7, "from": "ring"},
+  {"mm": [271.6, 113.1, 279.4, 153.7], "w": 7.8, "h": 40.6, "from": "ring"},
+  {"mm": [52.5, 112.7, 60.7, 153.3], "w": 8.2, "h": 40.6, "from": "ring"},
+  {"mm": [61.3, 112.9, 63.7, 153.3], "w": 2.4, "h": 40.4, "from": "ring"},
+  {"mm": [219.8, 134.2, 263.4, 150.5], "w": 43.6, "h": 16.2, "from": "ring"},
+  {"mm": [68.4, 134.1, 113.1, 150.3], "w": 44.6, "h": 16.2, "from": "ring"},
+  {"mm": [119.0, 134.1, 163.4, 150.3], "w": 44.4, "h": 16.2, "from": "ring"},
+  {"mm": [169.5, 133.9, 213.6, 150.3], "w": 44.1, "h": 16.4, "from": "ring"},
+  {"mm": [66.8, 120.4, 114.4, 132.0], "w": 47.6, "h": 11.6, "from": "ring"},
+  {"mm": [117.4, 120.5, 164.7, 131.9], "w": 47.3, "h": 11.4, "from": "ring"},
+  {"mm": [218.1, 120.4, 265.1, 131.9], "w": 47.1, "h": 11.5, "from": "ring"},
+  {"mm": [168.0, 120.5, 215.0, 131.7], "w": 47.1, "h": 11.2, "from": "ring"},
+  {"mm": [92.2, 115.3, 138.8, 118.1], "w": 46.6, "h": 2.8, "from": "ring"},
+  {"mm": [193.0, 115.3, 240.1, 118.1], "w": 47.1, "h": 2.8, "from": "ring"}
+ ],
+ "text": {
+  "words": 12,
+  "lines": [
+   {"mm": [37.4, 399.8, 143.6, 406.8], "text": "ARD- BECK SYSTEMS TD"},
+   {"mm": [120.0, 348.9, 207.3, 354.9], "text": "MP4 METER PANEL OUTLlN"},
+   {"mm": [281.3, 65.6, 302.5, 74.7], "text": "ps"},
+   {"mm": [269.7, 54.0, 291.7, 65.5], "text": "BS"},
+   {"mm": [247.0, 31.3, 265.8, 38.5], "text": "tp"},
+   {"mm": [239.9, 24.2, 261.0, 31.4], "text": "ht"}
+  ]
+ },
+ "title_block": {"mm": [52.8, 391.1, 132.0, 415.4], "from": "title-block words (training set)", "text": ["ARD- BECK SYSTEMS TD"]},
+ "dots": [{"c": [163.7, 354.1], "r": 0.7, "lines": 0}],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 338 × 432 mm, 1568 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–333 mm across, 16–426 mm up",
+  "- **Outlines:** line 244 rings, 3,789 straight (11,233 mm) / 689 curved (1,048 mm); text 27 rings, 286 straight (414 mm) / 75 curved (122 mm); tb 2 rings, 11 straight (22.3 mm) / 3 curved (4.2 mm)",
+  "- **Circles and arcs:** 4 circles, 0 arcs; largest r 1.8 @ (241.5, 125.8), r 1.8 @ (191.2, 125.7), r 1.8 @ (90.5, 125.8), r 1.7 @ (189.9, 106.3)",
+  "- **Closed boxes:** 30",
+  "- **Dots (junctions):** 1",
+  "- **Words (OCR):** 12 in 6 lines: ARD- BECK SYSTEMS TD · MP4 METER PANEL OUTLlN · ps · BS · tp · ht",
+  "- **Title block:** (53, 391)–(132, 415) mm: ARD- BECK SYSTEMS TD"
+ ]
+}

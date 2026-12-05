@@ -1,0 +1,60 @@
+{
+ "drawing": "Products/METERING/MP1/1992 - MP1 - MP2-MP3-MP4 Meter Panels.pdf",
+ "page": 38,
+ "version": 1,
+ "trace": "_traces/74df0990e11691f7-p38.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1568, 2000],
+  "mm": [338.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "38", "pages": "42"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.2, 0.0, 336.8, 422.9],
+ "outlines": {
+  "line": {"rings": 42, "straight": {"n": 521, "mm": 1743.1}, "curved": {"n": 82, "mm": 120.4}},
+  "text": {"rings": 187, "straight": {"n": 2213, "mm": 2671.7}, "curved": {"n": 680, "mm": 1066.4}}
+ },
+ "circles": [],
+ "boxes": [
+  {"mm": [163.0, 317.8, 168.0, 322.8], "w": 5.0, "h": 5.0, "from": "ring"},
+  {"mm": [163.0, 305.9, 168.0, 310.9], "w": 5.0, "h": 5.0, "from": "ring"}
+ ],
+ "text": {
+  "words": 25,
+  "lines": [
+   {"mm": [33.7, 403.5, 153.9, 413.4], "text": "WARD-BECK SYSTEMS LTD"},
+   {"mm": [137.7, 373.3, 205.1, 382.9], "text": "CONNECTOR LAYOUT"},
+   {"mm": [126.3, 373.9, 136.0, 381.6], "text": "P2"},
+   {"mm": [127.8, 360.1, 203.4, 368.3], "text": "M435 'M436 VU METER"},
+   {"mm": [180.3, 316.9, 198.0, 323.9], "text": "LAMP"},
+   {"mm": [200.4, 314.4, 240.3, 323.9], "text": "VOLTAGE"},
+   {"mm": [180.3, 304.9, 227.8, 311.8], "text": "LAMP COMMON"},
+   {"mm": [112.3, 231.4, 218.5, 240.2], "text": "TYPICAL MATING CONNECTOR_J2"},
+   {"mm": [60.9, 202.9, 101.5, 209.9], "text": "CRIMP TYPE"},
+   {"mm": [62.0, 187.4, 80.3, 194.4], "text": "BERG"},
+   {"mm": [118.7, 187.4, 155.4, 194.4], "text": "65039-035"},
+   {"mm": [177.0, 185.9, 249.4, 194.8], "text": "(Mini-Latch Housing)"},
+   {"mm": [62.0, 173.2, 80.3, 180.1], "text": "BERG"},
+   {"mm": [120.9, 173.2, 153.7, 180.1], "text": "PV-47712"},
+   {"mm": [180.7, 172.7, 249.8, 180.4], "text": "(Mini-PV Terminals)"},
+   {"mm": [44.0, 18.6, 90.2, 26.5], "text": "CA91003/C496-8P2"},
+   {"mm": [157.8, 17.3, 172.7, 25.2], "text": "6-2"}
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 338 × 432 mm, 1568 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–337 mm across, 0–423 mm up",
+  "- **Outlines:** line 42 rings, 521 straight (1,743 mm) / 82 curved (120 mm); text 187 rings, 2,213 straight (2,672 mm) / 680 curved (1,066 mm)",
+  "- **Closed boxes:** 2",
+  "- **Words (OCR):** 25 in 17 lines: WARD-BECK SYSTEMS LTD · CONNECTOR LAYOUT · P2 · M435 'M436 VU METER · LAMP · VOLTAGE · LAMP COMMON · TYPICAL MATING CONNECTOR_J2 · CRIMP TYPE · BERG · 65039-035 · (Mini-Latch Housing)"
+ ]
+}

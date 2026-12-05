@@ -1,0 +1,77 @@
+{
+ "drawing": "Products/METERING/MP1/1992 - MP1 - MP2-MP3-MP4 Meter Panels.pdf",
+ "page": 25,
+ "version": 1,
+ "trace": "_traces/74df0990e11691f7-p25.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1568, 2000],
+  "mm": [338.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "25", "pages": "42"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.2, 0.0, 310.5, 425.3],
+ "outlines": {
+  "line": {"rings": 99, "straight": {"n": 823, "mm": 2314.6}, "curved": {"n": 124, "mm": 169.8}},
+  "text": {"rings": 291, "straight": {"n": 3531, "mm": 4322.1}, "curved": {"n": 1049, "mm": 1634.2}}
+ },
+ "circles": [],
+ "boxes": [
+  {"mm": [163.2, 316.3, 168.0, 321.0], "w": 4.7, "h": 4.7, "from": "ring"},
+  {"mm": [163.2, 304.4, 168.0, 309.2], "w": 4.7, "h": 4.7, "from": "ring"},
+  {"mm": [175.1, 304.4, 180.1, 309.2], "w": 5.0, "h": 4.7, "from": "ring"},
+  {"mm": [163.2, 292.2, 168.0, 297.3], "w": 4.7, "h": 5.1, "from": "ring"},
+  {"mm": [163.2, 280.5, 168.0, 285.2], "w": 4.7, "h": 4.7, "from": "ring"},
+  {"mm": [175.1, 280.5, 180.1, 285.2], "w": 5.0, "h": 4.7, "from": "ring"},
+  {"mm": [163.2, 268.6, 168.0, 273.3], "w": 4.7, "h": 4.7, "from": "ring"},
+  {"mm": [175.1, 268.6, 180.1, 273.3], "w": 5.0, "h": 4.7, "from": "ring"}
+ ],
+ "text": {
+  "words": 41,
+  "lines": [
+   {"mm": [34.3, 402.4, 154.6, 412.0], "text": "WARD-BECK SYSTEMS LTD."},
+   {"mm": [138.2, 370.3, 206.2, 378.4], "text": "CONNECTOR LAYOUL"},
+   {"mm": [113.3, 358.8, 229.9, 366.4], "text": "M433 M434 PEAK  PROGRAM METER"},
+   {"mm": [79.9, 315.2, 106.2, 322.2], "text": "SUPPLY"},
+   {"mm": [108.4, 314.8, 137.5, 322.5], "text": "VOLTAGE"},
+   {"mm": [204.5, 315.2, 271.8, 322.2], "text": "OPT: LAMP VOLTAGE"},
+   {"mm": [57.2, 303.3, 137.1, 310.3], "text": "EXTERNAL METER DRIVE"},
+   {"mm": [204.5, 303.3, 283.7, 310.3], "text": "EXTERNAL METER DRIVE"},
+   {"mm": [113.3, 291.5, 137.1, 298.4], "text": "SHIELD"},
+   {"mm": [204.5, 291.5, 228.2, 298.4], "text": "SHIELD"},
+   {"mm": [99.3, 279.6, 114.0, 286.1], "text": "PPM"},
+   {"mm": [116.6, 279.6, 137.1, 286.5], "text": "INPUT"},
+   {"mm": [204.5, 278.9, 218.9, 285.9], "text": "PPM"},
+   {"mm": [221.3, 279.6, 242.2, 286.1], "text": "INPUT"},
+   {"mm": [81.0, 266.6, 136.4, 275.0], "text": "SUPPLY COMMON"},
+   {"mm": [190.0, 267.7, 197.5, 274.2], "text": "10"},
+   {"mm": [204.5, 267.3, 240.1, 274.2], "text": "OPT: LAMP"},
+   {"mm": [242.2, 267.3, 270.3, 274.7], "text": "COMMON"},
+   {"mm": [119.2, 223.5, 223.2, 230.7], "text": "TYPICAL MATING CONNECTOR J1"},
+   {"mm": [52.2, 205.5, 93.3, 212.5], "text": "CRIMP TYPE"},
+   {"mm": [52.2, 193.9, 70.6, 200.8], "text": "BERG"},
+   {"mm": [114.4, 193.9, 149.4, 200.8], "text": "65817-010"},
+   {"mm": [186.1, 192.2, 258.4, 200.8], "text": "(Mini-Latch Housing)"},
+   {"mm": [52.9, 181.8, 70.6, 188.3], "text": "BERG"},
+   {"mm": [114.4, 181.8, 147.5, 188.7], "text": "PV-47712"},
+   {"mm": [186.1, 180.3, 236.8, 188.9], "text": "(PV Terminals)"},
+   {"mm": [46.4, 19.4, 91.8, 26.4], "text": "CA91003/C433-434"},
+   {"mm": [170.6, 18.4, 183.5, 25.3], "text": "7-1"}
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 338 × 432 mm, 1568 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–310 mm across, 0–425 mm up",
+  "- **Outlines:** line 99 rings, 823 straight (2,315 mm) / 124 curved (170 mm); text 291 rings, 3,531 straight (4,322 mm) / 1,049 curved (1,634 mm)",
+  "- **Closed boxes:** 8",
+  "- **Words (OCR):** 41 in 28 lines: WARD-BECK SYSTEMS LTD. · CONNECTOR LAYOUL · M433 M434 PEAK  PROGRAM METER · SUPPLY · VOLTAGE · OPT: LAMP VOLTAGE · EXTERNAL METER DRIVE · EXTERNAL METER DRIVE · SHIELD · SHIELD · PPM · INPUT"
+ ]
+}

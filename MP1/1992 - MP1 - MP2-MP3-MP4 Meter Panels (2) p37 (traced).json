@@ -1,0 +1,76 @@
+{
+ "drawing": "Products/METERING/MP1/1992 - MP1 - MP2-MP3-MP4 Meter Panels (2).pdf",
+ "page": 37,
+ "version": 1,
+ "trace": "_traces/bc0aa2c4d4d1ae86-p37.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1568, 2000],
+  "mm": [338.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "37", "pages": "42"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.2, 0.0, 313.5, 423.2],
+ "outlines": {
+  "line": {"rings": 205, "straight": {"n": 1928, "mm": 3822.7}, "curved": {"n": 451, "mm": 661.1}},
+  "text": {"rings": 297, "straight": {"n": 3026, "mm": 3769.9}, "curved": {"n": 826, "mm": 1290.0}}
+ },
+ "circles": [],
+ "boxes": [
+  {"mm": [158.5, 315.2, 163.4, 320.2], "w": 5.0, "h": 5.0, "from": "ring"},
+  {"mm": [170.6, 315.2, 175.3, 320.2], "w": 4.7, "h": 5.0, "from": "ring"},
+  {"mm": [158.5, 303.3, 163.2, 308.1], "w": 4.7, "h": 4.7, "from": "ring"},
+  {"mm": [170.6, 303.3, 175.3, 308.1], "w": 4.7, "h": 4.7, "from": "ring"},
+  {"mm": [158.7, 291.2, 163.4, 296.2], "w": 4.7, "h": 5.0, "from": "ring"},
+  {"mm": [170.6, 291.2, 175.3, 296.2], "w": 4.7, "h": 5.0, "from": "ring"},
+  {"mm": [158.5, 279.4, 163.2, 284.4], "w": 4.7, "h": 5.0, "from": "ring"},
+  {"mm": [170.6, 279.4, 175.3, 284.3], "w": 4.7, "h": 5.0, "from": "ring"},
+  {"mm": [158.7, 267.3, 163.2, 272.2], "w": 4.5, "h": 5.0, "from": "ring"},
+  {"mm": [170.6, 267.5, 175.3, 272.2], "w": 4.7, "h": 4.7, "from": "ring"}
+ ],
+ "text": {
+  "words": 33,
+  "lines": [
+   {"mm": [27.9, 400.7, 147.2, 410.3], "text": "WARD-BECK SYSTEMS LTD"},
+   {"mm": [137.7, 369.0, 206.2, 378.6], "text": "CONNEETQR LQuI"},
+   {"mm": [129.1, 360.3, 165.8, 365.1], "text": "V4fie/HaAC"},
+   {"mm": [181.6, 360.3, 203.8, 365.1], "text": "UFTR"},
+   {"mm": [51.0, 315.6, 132.1, 320.4], "text": "FA Yubeli Toltae"},
+   {"mm": [221.5, 315.6, 277.0, 320.4], "text": "4ucpl Otace"},
+   {"mm": [52.7, 302.9, 84.6, 309.4], "text": "EXTERNA"},
+   {"mm": [88.5, 300.5, 134.7, 310.1], "text": "METEK DRIYE"},
+   {"mm": [200.8, 302.9, 256.5, 309.4], "text": "KTKRNAL METER"},
+   {"mm": [260.4, 300.5, 281.1, 310.1], "text": "DRIYE"},
+   {"mm": [109.9, 291.9, 132.1, 296.7], "text": "4hku"},
+   {"mm": [200.8, 291.9, 227.8, 296.7], "text": "Couot"},
+   {"mm": [113.1, 279.2, 132.3, 285.6], "text": "IpUT"},
+   {"mm": [213.5, 279.2, 232.7, 285.6], "text": "NpLI"},
+   {"mm": [81.2, 267.9, 132.1, 272.7], "text": "UetTKk couoa"},
+   {"mm": [221.5, 267.9, 248.5, 272.7], "text": "Coluom"},
+   {"mm": [114.6, 223.5, 210.3, 229.9], "text": "TTPICA MATTRG COMYEITCR"},
+   {"mm": [48.6, 202.1, 90.0, 211.7], "text": "cEMR QPE"},
+   {"mm": [109.9, 193.2, 130.6, 199.7], "text": "038+G"},
+   {"mm": [183.3, 193.2, 253.3, 199.7], "text": "{Mini-utcl Hauaing'"},
+   {"mm": [124.4, 182.0, 141.8, 186.8], "text": "4771"},
+   {"mm": [183.3, 182.0, 200.8, 186.8], "text": "Tini"},
+   {"mm": [216.8, 182.0, 250.2, 186.8], "text": "@mnai"},
+   {"mm": [239.0, 19.9, 309.8, 89.0], "text": "Khttp /AWBSps €"},
+   {"mm": [41.5, 19.9, 73.4, 24.7], "text": "Calo J C42"}
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 338 × 432 mm, 1568 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–314 mm across, 0–423 mm up",
+  "- **Outlines:** line 205 rings, 1,928 straight (3,823 mm) / 451 curved (661 mm); text 297 rings, 3,026 straight (3,770 mm) / 826 curved (1,290 mm)",
+  "- **Closed boxes:** 10",
+  "- **Words (OCR):** 33 in 25 lines: WARD-BECK SYSTEMS LTD · CONNEETQR LQuI · V4fie/HaAC · UFTR · FA Yubeli Toltae · 4ucpl Otace · EXTERNA · METEK DRIYE · KTKRNAL METER · DRIYE · 4hku · Couot"
+ ]
+}

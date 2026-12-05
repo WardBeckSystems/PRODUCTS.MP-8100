@@ -1,0 +1,55 @@
+{
+ "drawing": "Products/METERING/MP1/1992 - MP1 - MP2-MP3-MP4 Meter Panels (2).pdf",
+ "page": 1,
+ "version": 1,
+ "trace": "_traces/bc0aa2c4d4d1ae86-p1.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1568, 2000],
+  "mm": [338.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "1", "pages": "42"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.4, 0.0, 313.7, 426.4],
+ "outlines": {
+  "line": {"rings": 124, "straight": {"n": 1268, "mm": 2350.3}, "curved": {"n": 343, "mm": 561.8}},
+  "text": {"rings": 71, "straight": {"n": 590, "mm": 705.8}, "curved": {"n": 185, "mm": 276.7}},
+  "tb": {"rings": 14, "straight": {"n": 130, "mm": 195.3}, "curved": {"n": 30, "mm": 54.2}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 23,
+  "lines": [
+   {"mm": [31.5, 397.0, 150.3, 404.7], "text": "WARD- BECK SYSTE MS lTD."},
+   {"mm": [189.1, 401.1, 195.8, 407.1], "text": "In"},
+   {"mm": [264.5, 401.1, 289.5, 407.1], "text": "OIo\"\"\"I"},
+   {"mm": [274.0, 397.0, 282.8, 401.8], "text": ".l.l"},
+   {"mm": [127.8, 233.0, 212.0, 240.2], "text": "MPl MP2 MP3 MP4"},
+   {"mm": [138.0, 215.0, 201.9, 222.5], "text": "METER PANELS"},
+   {"mm": [281.3, 65.6, 302.5, 74.7], "text": "ps"},
+   {"mm": [194.1, 61.7, 215.7, 66.5], "text": "Hd Nll6"},
+   {"mm": [225.8, 61.7, 245.9, 66.5], "text": "SS UE."},
+   {"mm": [269.7, 54.0, 291.7, 65.5], "text": "BS"},
+   {"mm": [196.9, 47.7, 214.2, 53.2], "text": "Q\"U4T,"},
+   {"mm": [247.0, 31.3, 265.8, 38.5], "text": "tp"},
+   {"mm": [239.9, 24.2, 261.0, 31.4], "text": "ht"}
+  ]
+ },
+ "title_block": {"mm": [24.7, 388.4, 90.4, 413.2], "from": "title-block words (training set)", "text": []},
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 338 × 432 mm, 1568 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–314 mm across, 0–426 mm up",
+  "- **Outlines:** line 124 rings, 1,268 straight (2,350 mm) / 343 curved (562 mm); text 71 rings, 590 straight (706 mm) / 185 curved (277 mm); tb 14 rings, 130 straight (195 mm) / 30 curved (54.2 mm)",
+  "- **Words (OCR):** 23 in 13 lines: WARD- BECK SYSTE MS lTD. · In · OIo\"\"\"I · .l.l · MPl MP2 MP3 MP4 · METER PANELS · ps · Hd Nll6 · SS UE. · BS · Q\"U4T, · tp",
+  "- **Title block:** (25, 388)–(90, 413) mm"
+ ]
+}
