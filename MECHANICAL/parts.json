@@ -1,0 +1,101 @@
+{
+ "source": "WBS-CUSTOM / Metal Shop catalogue",
+ "parts": [
+  {
+   "part": "8100-006",
+   "name": "PCB Isolator Light Bar",
+   "catalogue": "PCB ISOLATOR LIGHT BAR",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "MP series chassis"
+  },
+  {
+   "part": "8100-007-1",
+   "name": "Meter Mounting Plate",
+   "catalogue": "METER MOUNTING PLATE",
+   "rohs": true,
+   "shop": "Metal Shop / 8100",
+   "product": "MP series chassis"
+  },
+  {
+   "part": "8100-007-2",
+   "name": "Washer",
+   "catalogue": "WASHER",
+   "rohs": true,
+   "shop": "Metal Shop / 8100",
+   "product": "MP series chassis"
+  },
+  {
+   "part": "8100-008",
+   "name": "Modified Solder Lug",
+   "catalogue": "MODIFIED SOLDER LUG",
+   "rohs": true,
+   "shop": "Metal Shop / 8100",
+   "product": "MP series chassis"
+  },
+  {
+   "part": "8100-COVER",
+   "name": "MP Series Top/Bottom Cover",
+   "catalogue": "MP SERIES TOP/BOTTOM COVER",
+   "rohs": true,
+   "shop": "Metal Shop / 8100",
+   "product": "MP series chassis"
+  },
+  {
+   "part": "8100-REAR",
+   "name": "MP Series Rear Panel",
+   "catalogue": "MP SERIES REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / 8100",
+   "product": "MP series chassis"
+  },
+  {
+   "part": "8100-SIDE",
+   "name": "MP Series Side Bracket",
+   "catalogue": "MP SERIES SIDE BRACKET",
+   "rohs": true,
+   "shop": "Metal Shop / 8100",
+   "product": "MP series chassis"
+  },
+  {
+   "part": "8100-WASHER",
+   "name": "MP Series Meter Washer",
+   "catalogue": "MP SERIES METER WASHER",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "MP series chassis"
+  },
+  {
+   "part": "8100MP-1",
+   "name": "Meter Panel (1)",
+   "catalogue": "METER PANEL (1)",
+   "rohs": true,
+   "shop": "Metal Shop / 8100",
+   "product": "MP series chassis"
+  },
+  {
+   "part": "8100MP-2",
+   "name": "Meter Panel (2)",
+   "catalogue": "METER PANEL (2)",
+   "rohs": true,
+   "shop": "Metal Shop / 8100",
+   "product": "MP series chassis"
+  },
+  {
+   "part": "8100MP-3",
+   "name": "Meter Panel (3)",
+   "catalogue": "METER PANEL (3)",
+   "rohs": true,
+   "shop": "Metal Shop / 8100",
+   "product": "MP series chassis"
+  },
+  {
+   "part": "8100MP-4",
+   "name": "Meter Panel (4)",
+   "catalogue": "METER PANEL (4)",
+   "rohs": true,
+   "shop": "Metal Shop / 8100",
+   "product": "MP series chassis"
+  }
+ ]
+}
