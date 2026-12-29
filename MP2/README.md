@@ -60,6 +60,17 @@ The MP2 is not in the engineering [software listings](https://wardbecksystems.gi
 | ? | [19xx - MP3 - DOC - MP Series Information Sheet.jpg](../Products/METERING/MP3/19xx%20-%20MP3%20-%20DOC%20-%20MP%20Series%20Information%20Sheet.jpg) | [note](../Products/METERING/MP3/19xx%20-%20MP3%20-%20DOC%20-%20MP%20Series%20Information%20Sheet.jpg.md) |
 | ? | [19xx - MP4 - DOC - MP Series Information Sheet.jpg](../Products/METERING/MP4/19xx%20-%20MP4%20-%20DOC%20-%20MP%20Series%20Information%20Sheet.jpg) | [note](../Products/METERING/MP4/19xx%20-%20MP4%20-%20DOC%20-%20MP%20Series%20Information%20Sheet.jpg.md) |
 
+## Units seen
+
+From the photos of an [eBay listing](https://www.ebay.com/itm/880215778678) (Chester, New Jersey, listed 2026-12-17).
+
+|  |  |
+|---|---|
+| Serial number | 57725 |
+| Front | 2 VU meters and 1 correlation meter (-1 to +1), +10 dB switch with lamp, green designation strip |
+| Rear | METER1 to METER4 with CAL1 to CAL4; connectors fitted on METER1 and METER2 only |
+| Power | 115 VAC, 1A SB |
+
 ## Footnotes
 
 1. Despite “(CURVE)” in its name, 8100MP-FRONT-SILK keeps the title “MP SERIES by WARD-BECK SYSTEMS” as live Hobo Std text; only its CorelDRAW PDF export carries the glyph outlines. — `#MP (8100) #SERIES/8100 CHASSIS - #ARTWORK #DA #2016/8100MP-FRONT-SILK (CURVE).CDR`
